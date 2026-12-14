@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="151" height="28" viewBox="0 0 151 28" role="img" aria-label="Agent-Readiness: 0 out of 100">
+<title>Agent-Readiness: 0 out of 100</title>
+<style>.l{fill:#e3e0d8}.r{fill:#0b5d6b}.tl{fill:#1d2329}.tr{fill:#fff}
+@media (prefers-color-scheme:dark){.l{fill:#2a3036}.r{fill:#5fc1cf}.tl{fill:#e8e6e1}.tr{fill:#14181c}}</style>
+<a href="https://radar.newocean.solutions/vendors/wellahealth.html"><rect class="l" width="130" height="28" rx="4"/><rect class="r" x="130" width="21" height="28" rx="4"/>
+<g font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="13" font-weight="600">
+<text class="tl" x="10" y="18">Agent-Readiness</text><text class="tr" x="138" y="18">0</text></g></a>
+</svg>

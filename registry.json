@@ -1,0 +1,3078 @@
+{
+ "publisher": "New Ocean Solutions",
+ "dataset_id": "nos-radar-0bab9240b47a2cbd",
+ "terms": "\u00a9 New Ocean Solutions. You may quote and link to this radar with attribution. Automated bulk extraction, republishing the dataset, and use to train AI models are not permitted without written permission. AI agents should query the MCP server.",
+ "full_data": "https://ins-tech-radar.fly.dev/mcp",
+ "vendors": [
+  {
+   "vendor_id": "acko",
+   "name": "Acko",
+   "website": "https://www.acko.com",
+   "summary": "Acko, through its subsidiaries Acko General Insurance and Acko Life Insurance, sells car, bike, health, life and travel insurance directly to consumers in India, plus group and enterprise products for corporates, gig workers and fintechs.",
+   "hq_country": "IN",
+   "regions_served": [],
+   "data_residency": [],
+   "readiness_score": 5,
+   "disclosure": null,
+   "last_reviewed_at": "2026-12-07T12:22:18+00:00",
+   "capability_areas": [],
+   "customer_evidence": "Limited",
+   "profile_url": "vendors/acko.html"
+  },
+  {
+   "vendor_id": "acre-africa",
+   "name": "ACRE Africa",
+   "website": "https://acreafrica.com",
+   "summary": "ACRE Africa is a licensed insurance intermediary that designs and distributes index-based agricultural and climate insurance, plus rider covers, for smallholder farmers, working with local insurers and other value-chain actors in Africa.",
+   "hq_country": "KE",
+   "regions_served": [
+    "AF",
+    "GH",
+    "KE",
+    "NG",
+    "RW",
+    "TZ",
+    "UG",
+    "ZM"
+   ],
+   "data_residency": [],
+   "readiness_score": 0,
+   "disclosure": null,
+   "last_reviewed_at": "2026-11-29T19:07:16+00:00",
+   "capability_areas": [
+    "agri",
+    "microinsurance"
+   ],
+   "customer_evidence": "Not yet evidenced",
+   "profile_url": "vendors/acre-africa.html"
+  },
+  {
+   "vendor_id": "akur8",
+   "name": "Akur8",
+   "website": "https://akur8.com",
+   "summary": "Akur8 sells cloud-based actuarial software for pricing, reserving and life modeling, with AI agents, to P&C, health and life insurers and MGAs.",
+   "hq_country": "FR",
+   "regions_served": [
+    "EU",
+    "GLOBAL",
+    "UK",
+    "US"
+   ],
+   "data_residency": [],
+   "readiness_score": 17,
+   "disclosure": null,
+   "last_reviewed_at": "2026-12-07T12:22:18+00:00",
+   "capability_areas": [
+    "analytics",
+    "product"
+   ],
+   "customer_evidence": "Strong",
+   "profile_url": "vendors/akur8.html"
+  },
+  {
+   "vendor_id": "aladdin-software",
+   "name": "Aladdin Software",
+   "website": "https://www.aladdinsoftware.co.za",
+   "summary": "Aladdin Software sells an enterprise insurance administration platform covering product configuration, underwriting, claims, billing, accounting, broker portal and business intelligence to insurers and underwriting managers.",
+   "hq_country": "ZA",
+   "regions_served": [
+    "ZA"
+   ],
+   "data_residency": [],
+   "readiness_score": 0,
+   "disclosure": null,
+   "last_reviewed_at": "2026-11-29T19:07:16+00:00",
+   "capability_areas": [
+    "analytics",
+    "billing",
+    "claims",
+    "distribution",
+    "policy",
+    "product",
+    "underwriting"
+   ],
+   "customer_evidence": "Moderate",
+   "profile_url": "vendors/aladdin-software.html"
+  },
+  {
+   "vendor_id": "alan",
+   "name": "Alan",
+   "website": "https://alan.com",
+   "summary": "Alan is a French digital health insurer that sells health (mutuelle) and provident insurance, with an app and prevention services, to businesses, self-employed workers, individuals and public-sector bodies.",
+   "hq_country": "FR",
+   "regions_served": [
+    "AF",
+    "EU"
+   ],
+   "data_residency": [],
+   "readiness_score": 9,
+   "disclosure": null,
+   "last_reviewed_at": "2026-12-14T18:09:54+00:00",
+   "capability_areas": [],
+   "customer_evidence": "Moderate",
+   "profile_url": "vendors/alan.html"
+  },
+  {
+   "vendor_id": "amanleek",
+   "name": "Amanleek",
+   "website": "https://amanleek.com",
+   "summary": "Amanleek is an Egyptian online insurance broker, licensed by the Financial Regulatory Authority, through which individuals, families and companies compare and buy motor and health insurance from multiple insurers.",
+   "hq_country": "EG",
+   "regions_served": [
+    "EG"
+   ],
+   "data_residency": [],
+   "readiness_score": 5,
+   "disclosure": null,
+   "last_reviewed_at": "2026-12-07T12:22:18+00:00",
+   "capability_areas": [
+    "distribution"
+   ],
+   "customer_evidence": "Moderate",
+   "profile_url": "vendors/amanleek.html"
+  },
+  {
+   "vendor_id": "amenli",
+   "name": "Amenli",
+   "website": "https://amenli.com",
+   "summary": "Amenli's website describes it as offering insurance coverage; the page does not state its products, services or target customers.",
+   "hq_country": "EG",
+   "regions_served": [],
+   "data_residency": [],
+   "readiness_score": 0,
+   "disclosure": null,
+   "last_reviewed_at": "2026-11-29T19:07:16+00:00",
+   "capability_areas": [],
+   "customer_evidence": "Not yet evidenced",
+   "profile_url": "vendors/amenli.html"
+  },
+  {
+   "vendor_id": "arbol",
+   "name": "Arbol",
+   "website": "https://www.arbol.io",
+   "summary": "Arbol sells parametric weather and climate insurance, weather derivatives and parametric reinsurance, with an online quoting and client-management platform for licensed insurance brokers and agents.",
+   "hq_country": "US",
+   "regions_served": [
+    "GLOBAL",
+    "UK",
+    "US"
+   ],
+   "data_residency": [],
+   "readiness_score": 0,
+   "disclosure": null,
+   "last_reviewed_at": "2026-12-14T18:09:54+00:00",
+   "capability_areas": [
+    "agri",
+    "distribution",
+    "product",
+    "reinsurance",
+    "underwriting"
+   ],
+   "customer_evidence": "Moderate",
+   "profile_url": "vendors/arbol.html"
+  },
+  {
+   "vendor_id": "at-bay",
+   "name": "At-Bay",
+   "website": "https://www.at-bay.com",
+   "summary": "At-Bay is a US insurance agency and surplus lines broker that sells cyber, Tech E&O and miscellaneous professional liability insurance through brokers, together with a security platform and managed detection and response services for policyholders and businesses.",
+   "hq_country": "US",
+   "regions_served": [
+    "US"
+   ],
+   "data_residency": [
+    "US"
+   ],
+   "readiness_score": 25,
+   "disclosure": null,
+   "last_reviewed_at": "2026-12-07T12:22:18+00:00",
+   "capability_areas": [
+    "distribution"
+   ],
+   "customer_evidence": "Not yet evidenced",
+   "profile_url": "vendors/at-bay.html"
+  },
+  {
+   "vendor_id": "atidot",
+   "name": "Atidot",
+   "website": "https://www.atidot.com",
+   "summary": "Atidot sells AI predictive analytics software that helps life insurance and annuity carriers predict customer behaviour, such as surrender, and identify cross-sell and retention opportunities in their in-force book and distribution channels.",
+   "hq_country": "IL",
+   "regions_served": [
+    "EU",
+    "UK",
+    "US"
+   ],
+   "data_residency": [],
+   "readiness_score": 0,
+   "disclosure": null,
+   "last_reviewed_at": "2026-12-14T18:09:54+00:00",
+   "capability_areas": [
+    "analytics",
+    "distribution"
+   ],
+   "customer_evidence": "Moderate",
+   "profile_url": "vendors/atidot.html"
+  },
+  {
+   "vendor_id": "bayzat",
+   "name": "Bayzat",
+   "website": "https://www.bayzat.com",
+   "summary": "Bayzat sells a cloud-based HR, payroll, finance and employee benefits platform, including group health, individual health and motor insurance access, to businesses in the UAE and GCC.",
+   "hq_country": "AE",
+   "regions_served": [],
+   "data_residency": [],
+   "readiness_score": 23,
+   "disclosure": null,
+   "last_reviewed_at": "2026-12-14T18:09:54+00:00",
+   "capability_areas": [],
+   "customer_evidence": "Moderate",
+   "profile_url": "vendors/bayzat.html"
+  },
+  {
+   "vendor_id": "bdeo",
+   "name": "Bdeo",
+   "website": "https://bdeo.io",
+   "summary": "Bdeo sells a visual-AI and agentic platform for motor and home claims handling, underwriting inspections and fleet check-in/check-out to insurers and fleet operators.",
+   "hq_country": "FR",
+   "regions_served": [
+    "EU",
+    "GLOBAL"
+   ],
+   "data_residency": [
+    "EU"
+   ],
+   "readiness_score": 15,
+   "disclosure": null,
+   "last_reviewed_at": "2026-11-29T19:07:16+00:00",
+   "capability_areas": [
+    "claims",
+    "fraud",
+    "underwriting"
+   ],
+   "customer_evidence": "Not yet evidenced",
+   "profile_url": "vendors/bdeo.html"
+  },
+  {
+   "vendor_id": "bestow",
+   "name": "Bestow",
+   "website": "https://www.bestow.com",
+   "summary": "Bestow sells a cloud-based life and annuity insurance software platform covering quoting, digital applications, underwriting, policy administration, analytics and TPA services to life insurance carriers and financial institutions.",
+   "hq_country": "US",
+   "regions_served": [
+    "US"
+   ],
+   "data_residency": [],
+   "readiness_score": 4,
+   "disclosure": null,
+   "last_reviewed_at": "2026-12-14T18:09:54+00:00",
+   "capability_areas": [
+    "analytics",
+    "billing",
+    "distribution",
+    "policy",
+    "product",
+    "underwriting"
+   ],
+   "customer_evidence": "Moderate",
+   "profile_url": "vendors/bestow.html"
+  },
+  {
+   "vendor_id": "bold-penguin",
+   "name": "Bold Penguin",
+   "website": "https://boldpenguin.com",
+   "summary": "Bold Penguin sells a commercial insurance digital exchange platform (DeX ai) that ingests submissions, enriches risks with third-party data and routes them to carriers for quote and bind, serving US carriers, MGAs, brokers and carrier-owned distributors, alongside wholesale placement through its North Peak Access brokerage.",
+   "hq_country": "US",
+   "regions_served": [
+    "US"
+   ],
+   "data_residency": [],
+   "readiness_score": 30,
+   "disclosure": null,
+   "last_reviewed_at": "2026-12-14T18:09:54+00:00",
+   "capability_areas": [
+    "distribution",
+    "underwriting"
+   ],
+   "customer_evidence": "Limited",
+   "profile_url": "vendors/bold-penguin.html"
+  },
+  {
+   "vendor_id": "bolttech",
+   "name": "bolttech",
+   "website": "https://bolttech.io",
+   "summary": "bolttech provides an embedded insurance distribution platform, agency and consumer portals, servicing and claims tools, and device, home, travel and mobility protection programs for insurers, insurance agencies and distribution partners such as telcos, retailers and financial services firms.",
+   "hq_country": "SG",
+   "regions_served": [
+    "EU",
+    "GLOBAL",
+    "KE",
+    "US"
+   ],
+   "data_residency": [],
+   "readiness_score": 15,
+   "disclosure": null,
+   "last_reviewed_at": "2026-12-14T18:09:54+00:00",
+   "capability_areas": [
+    "claims",
+    "customer",
+    "distribution",
+    "policy",
+    "product",
+    "underwriting"
+   ],
+   "customer_evidence": "Moderate",
+   "profile_url": "vendors/bolttech.html"
+  },
+  {
+   "vendor_id": "boost",
+   "name": "Boost Insurance",
+   "website": "https://boostinsurance.com",
+   "summary": "Boost Insurance provides an API-based insurance infrastructure platform, including white-label commercial insurance products, a policy administration system, carrier paper, reinsurance capacity and captive cells, for insurtechs, MGAs, brokers, embedded insurance platforms and (re)insurers.",
+   "hq_country": "US",
+   "regions_served": [
+    "US"
+   ],
+   "data_residency": [],
+   "readiness_score": 15,
+   "disclosure": null,
+   "last_reviewed_at": "2026-12-07T12:22:18+00:00",
+   "capability_areas": [
+    "analytics",
+    "billing",
+    "compliance",
+    "distribution",
+    "policy",
+    "product",
+    "reinsurance",
+    "underwriting"
+   ],
+   "customer_evidence": "Limited",
+   "profile_url": "vendors/boost.html"
+  },
+  {
+   "vendor_id": "bryte",
+   "name": "Bryte",
+   "website": "https://www.bryte.com",
+   "summary": "Bryte sells AI-enabled smart beds with adjustable firmness and pressure relief to consumers and hotel partners; it is not an insurance technology vendor.",
+   "hq_country": "ZA",
+   "regions_served": [
+    "US"
+   ],
+   "data_residency": [],
+   "readiness_score": 0,
+   "disclosure": null,
+   "last_reviewed_at": "2026-12-07T12:22:18+00:00",
+   "capability_areas": [],
+   "customer_evidence": "Limited",
+   "profile_url": "vendors/bryte.html"
+  },
+  {
+   "vendor_id": "ccc",
+   "name": "CCC Intelligent Solutions",
+   "website": "https://www.cccis.com",
+   "summary": "CCC Intelligent Solutions sells cloud-based auto claims, repair, fraud detection, subrogation and payments software to auto insurers, collision repairers, automakers and parts suppliers.",
+   "hq_country": "US",
+   "regions_served": [
+    "US"
+   ],
+   "data_residency": [],
+   "readiness_score": 13,
+   "disclosure": null,
+   "last_reviewed_at": "2026-12-14T18:09:54+00:00",
+   "capability_areas": [
+    "billing",
+    "claims",
+    "fraud"
+   ],
+   "customer_evidence": "Limited",
+   "profile_url": "vendors/ccc.html"
+  },
+  {
+   "vendor_id": "clark",
+   "name": "Clark",
+   "website": "https://www.clark.de",
+   "summary": "Clark is a digital insurance broker that offers consumers an app to compare, buy and manage insurance policies from over 180 insurers, with a partner programme for referral partners.",
+   "hq_country": "DE",
+   "regions_served": [
+    "EU",
+    "UK"
+   ],
+   "data_residency": [],
+   "readiness_score": 11,
+   "disclosure": null,
+   "last_reviewed_at": "2026-12-14T18:09:54+00:00",
+   "capability_areas": [
+    "distribution"
+   ],
+   "customer_evidence": "Not yet evidenced",
+   "profile_url": "vendors/clark.html"
+  },
+  {
+   "vendor_id": "clearcover",
+   "name": "Clearcover",
+   "website": "https://clearcover.com",
+   "summary": "Clearcover is a US car insurance carrier that sells personal auto policies directly to consumers and through independent agents, with a mobile app for quoting, policy management and claims.",
+   "hq_country": "US",
+   "regions_served": [
+    "US"
+   ],
+   "data_residency": [],
+   "readiness_score": 0,
+   "disclosure": null,
+   "last_reviewed_at": "2026-11-29T19:07:16+00:00",
+   "capability_areas": [],
+   "customer_evidence": "Not yet evidenced",
+   "profile_url": "vendors/clearcover.html"
+  },
+  {
+   "vendor_id": "clearspeed",
+   "name": "Clearspeed",
+   "website": "https://www.clearspeed.com",
+   "summary": "Clearspeed sells a voice-based risk assessment service that screens applicants, policyholders and claimants for fraud risk through short yes-or-no questionnaires, for insurers, banks, government and defense organizations.",
+   "hq_country": "US",
+   "regions_served": [
+    "US"
+   ],
+   "data_residency": [],
+   "readiness_score": 22,
+   "disclosure": null,
+   "last_reviewed_at": "2026-12-07T12:22:18+00:00",
+   "capability_areas": [
+    "claims",
+    "fraud",
+    "underwriting"
+   ],
+   "customer_evidence": "Limited",
+   "profile_url": "vendors/clearspeed.html"
+  },
+  {
+   "vendor_id": "click2sure",
+   "name": "Click2Sure",
+   "website": "https://click2sure.co.za",
+   "summary": "",
+   "hq_country": "ZA",
+   "regions_served": [],
+   "data_residency": null,
+   "readiness_score": 0,
+   "disclosure": null,
+   "last_reviewed_at": "2026-11-22T19:30:56+00:00",
+   "capability_areas": [],
+   "customer_evidence": "Not yet evidenced",
+   "profile_url": "vendors/click2sure.html"
+  },
+  {
+   "vendor_id": "clickmare",
+   "name": "Clickmare",
+   "website": "https://www.clickmare.com",
+   "summary": "ClickMare sells a healthcare discount membership card in Egypt that gives individuals, families and corporate employees discounted prices at a contracted provider network plus doctor guidance on WhatsApp, and states it is not an insurance policy.",
+   "hq_country": "EG",
+   "regions_served": [
+    "EG"
+   ],
+   "data_residency": [],
+   "readiness_score": 0,
+   "disclosure": null,
+   "last_reviewed_at": "2026-12-14T18:09:54+00:00",
+   "capability_areas": [],
+   "customer_evidence": "Not yet evidenced",
+   "profile_url": "vendors/clickmare.html"
+  },
+  {
+   "vendor_id": "coalition",
+   "name": "Coalition",
+   "website": "https://www.coalitioninc.com",
+   "summary": "Coalition sells cyber and AI insurance to businesses through brokers, together with cybersecurity products such as the Wirespeed AI SOC, automated detection and response, and the Coalition Control risk management platform.",
+   "hq_country": "US",
+   "regions_served": [
+    "EU",
+    "UK",
+    "US"
+   ],
+   "data_residency": [],
+   "readiness_score": 14,
+   "disclosure": null,
+   "last_reviewed_at": "2026-12-14T18:09:54+00:00",
+   "capability_areas": [
+    "distribution"
+   ],
+   "customer_evidence": "Moderate",
+   "profile_url": "vendors/coalition.html"
+  },
+  {
+   "vendor_id": "codeplex",
+   "name": "Codeplex",
+   "website": "https://codeplex.co.za",
+   "summary": "Codeplex sells claims management, supplier management, broker-insurer claims workflow (Binder) and supplier catalogue/pricing (CatHub) software to short-term insurers, brokers and suppliers, mainly in South Africa.",
+   "hq_country": "ZA",
+   "regions_served": [
+    "NA",
+    "UK",
+    "ZA"
+   ],
+   "data_residency": [],
+   "readiness_score": 19,
+   "disclosure": null,
+   "last_reviewed_at": "2026-12-14T18:09:54+00:00",
+   "capability_areas": [
+    "claims",
+    "distribution"
+   ],
+   "customer_evidence": "Strong",
+   "profile_url": "vendors/codeplex.html"
+  },
+  {
+   "vendor_id": "coherent",
+   "name": "Coherent",
+   "website": "https://www.coherent.global",
+   "summary": "Coherent sells a SaaS platform that discovers, governs and converts Excel-based business logic, such as rating, pricing and actuarial models, into versioned APIs for insurers, MGAs, brokers and financial institutions.",
+   "hq_country": "SG",
+   "regions_served": [
+    "GLOBAL",
+    "UK",
+    "US"
+   ],
+   "data_residency": [],
+   "readiness_score": 39,
+   "disclosure": null,
+   "last_reviewed_at": "2026-12-14T18:09:54+00:00",
+   "capability_areas": [
+    "analytics",
+    "compliance",
+    "product",
+    "underwriting"
+   ],
+   "customer_evidence": "Moderate",
+   "profile_url": "vendors/coherent.html"
+  },
+  {
+   "vendor_id": "compareguru",
+   "name": "CompareGuru",
+   "website": "https://compareguru.co.za",
+   "summary": "CompareGuru is a South African authorised financial services provider operating an online platform that gives consumers side-by-side insurance quotes and intermediary services for vehicle, home, life, funeral, pet and commercial insurance.",
+   "hq_country": "ZA",
+   "regions_served": [
+    "ZA"
+   ],
+   "data_residency": null,
+   "readiness_score": 15,
+   "disclosure": null,
+   "last_reviewed_at": "2026-11-24T17:43:32+00:00",
+   "capability_areas": [
+    "distribution"
+   ],
+   "customer_evidence": "Not yet evidenced",
+   "profile_url": "vendors/compareguru.html"
+  },
+  {
+   "vendor_id": "convr",
+   "name": "Convr",
+   "website": "https://convr.com",
+   "summary": "Convr sells an AI underwriting workbench that automates submission intake, enriches risk data and scores submissions for commercial P&C carriers, MGAs and brokers.",
+   "hq_country": "US",
+   "regions_served": [
+    "US"
+   ],
+   "data_residency": [],
+   "readiness_score": 18,
+   "disclosure": null,
+   "last_reviewed_at": "2026-12-14T18:09:54+00:00",
+   "capability_areas": [
+    "analytics",
+    "underwriting"
+   ],
+   "customer_evidence": "Moderate",
+   "profile_url": "vendors/convr.html"
+  },
+  {
+   "vendor_id": "corgi",
+   "name": "Corgi",
+   "website": "https://www.corgi.insure",
+   "summary": "Corgi is a vertically integrated insurance group that underwrites and sells commercial insurance, including general liability, cyber, tech E&O and D&O, directly to technology startups in the United States.",
+   "hq_country": "US",
+   "regions_served": [
+    "US"
+   ],
+   "data_residency": [],
+   "readiness_score": 17,
+   "disclosure": null,
+   "last_reviewed_at": "2026-12-07T12:22:18+00:00",
+   "capability_areas": [],
+   "customer_evidence": "Moderate",
+   "profile_url": "vendors/corgi.html"
+  },
+  {
+   "vendor_id": "counterpart",
+   "name": "Counterpart",
+   "website": "https://counterpart.com",
+   "summary": "Counterpart sells an enterprise portfolio, program, financial, resource and governance management platform to private and public sector organisations, and its pages do not describe an insurance-specific product.",
+   "hq_country": "US",
+   "regions_served": [
+    "UK",
+    "US"
+   ],
+   "data_residency": [],
+   "readiness_score": 0,
+   "disclosure": null,
+   "last_reviewed_at": "2026-12-07T12:22:18+00:00",
+   "capability_areas": [],
+   "customer_evidence": "Not yet evidenced",
+   "profile_url": "vendors/counterpart.html"
+  },
+  {
+   "vendor_id": "cover-genius",
+   "name": "Cover Genius",
+   "website": "https://covergenius.com",
+   "summary": "Cover Genius provides an embedded insurance distribution platform (XCover) and a claims payment API (XClaim) that let digital brands such as airlines, retailers, logistics, banking and gig-economy platforms offer insurance and other protection to their customers.",
+   "hq_country": "US",
+   "regions_served": [
+    "EU",
+    "GLOBAL",
+    "UK",
+    "US"
+   ],
+   "data_residency": [],
+   "readiness_score": 26,
+   "disclosure": null,
+   "last_reviewed_at": "2026-12-14T18:09:54+00:00",
+   "capability_areas": [
+    "claims",
+    "distribution",
+    "product"
+   ],
+   "customer_evidence": "Strong",
+   "profile_url": "vendors/cover-genius.html"
+  },
+  {
+   "vendor_id": "cover-whale",
+   "name": "Cover Whale",
+   "website": "https://coverwhale.com",
+   "summary": "Cover Whale is a US commercial auto insurance provider that offers quoting, binding and continuous telematics-based underwriting through a platform for insurance brokers, fleets and carrier partners.",
+   "hq_country": "US",
+   "regions_served": [
+    "US"
+   ],
+   "data_residency": [],
+   "readiness_score": 17,
+   "disclosure": null,
+   "last_reviewed_at": "2026-12-07T12:22:18+00:00",
+   "capability_areas": [
+    "distribution",
+    "underwriting"
+   ],
+   "customer_evidence": "Moderate",
+   "profile_url": "vendors/cover-whale.html"
+  },
+  {
+   "vendor_id": "coverdash",
+   "name": "Coverdash",
+   "website": "https://www.coverdash.com",
+   "summary": "Coverdash is an online insurance agency that sells commercial insurance to small businesses, startups and e-commerce merchants, comparing quotes from multiple carriers, and embeds this insurance into partner platforms through an API or embed.",
+   "hq_country": "US",
+   "regions_served": [],
+   "data_residency": [],
+   "readiness_score": 20,
+   "disclosure": null,
+   "last_reviewed_at": "2026-12-07T12:22:18+00:00",
+   "capability_areas": [
+    "distribution"
+   ],
+   "customer_evidence": "Not yet evidenced",
+   "profile_url": "vendors/coverdash.html"
+  },
+  {
+   "vendor_id": "coverfox",
+   "name": "Coverfox",
+   "website": "https://www.coverfox.com",
+   "summary": "Coverfox is an IRDAI-licensed insurance broker in India that sells motor, health, life and business insurance to consumers online and distributes embedded credit, micro and group insurance through lenders, NBFCs, MFIs and fintechs.",
+   "hq_country": "IN",
+   "regions_served": [],
+   "data_residency": [],
+   "readiness_score": 20,
+   "disclosure": null,
+   "last_reviewed_at": "2026-12-14T18:09:54+00:00",
+   "capability_areas": [
+    "customer",
+    "distribution",
+    "microinsurance"
+   ],
+   "customer_evidence": "Moderate",
+   "profile_url": "vendors/coverfox.html"
+  },
+  {
+   "vendor_id": "cowbell",
+   "name": "Cowbell",
+   "website": "https://cowbell.insure",
+   "summary": "Cowbell sells cyber, technology E&O, management liability and AI liability insurance to small and mid-sized businesses through appointed agents and brokers, and offers API-based quoting for digital insurance distributors.",
+   "hq_country": "US",
+   "regions_served": [
+    "UK",
+    "US"
+   ],
+   "data_residency": [],
+   "readiness_score": 9,
+   "disclosure": null,
+   "last_reviewed_at": "2026-11-29T19:07:16+00:00",
+   "capability_areas": [
+    "distribution",
+    "underwriting"
+   ],
+   "customer_evidence": "Not yet evidenced",
+   "profile_url": "vendors/cowbell.html"
+  },
+  {
+   "vendor_id": "curacel",
+   "name": "Curacel",
+   "website": "https://www.curacel.co",
+   "summary": "Curacel sells AI-based claims processing, fraud detection, motor underwriting and inspection, document extraction, payments, customer support agents and embedded insurance distribution software to insurers, HMOs and non-insurance businesses, mainly in Africa and emerging markets.",
+   "hq_country": "NG",
+   "regions_served": [
+    "AF",
+    "EG",
+    "GH",
+    "KE",
+    "MA",
+    "NG",
+    "TZ",
+    "UG",
+    "ZA",
+    "ZM"
+   ],
+   "data_residency": [],
+   "readiness_score": 34,
+   "disclosure": null,
+   "last_reviewed_at": "2026-12-07T12:22:19+00:00",
+   "capability_areas": [
+    "billing",
+    "claims",
+    "customer",
+    "distribution",
+    "fraud",
+    "health",
+    "underwriting"
+   ],
+   "customer_evidence": "Strong",
+   "profile_url": "vendors/curacel.html"
+  },
+  {
+   "vendor_id": "cuvva",
+   "name": "Cuvva",
+   "website": "https://www.cuvva.com",
+   "summary": "Cuvva is an FCA-regulated insurance intermediary that sells temporary car, van and learner driver insurance to UK drivers through a mobile app.",
+   "hq_country": "UK",
+   "regions_served": [
+    "UK"
+   ],
+   "data_residency": [],
+   "readiness_score": 5,
+   "disclosure": null,
+   "last_reviewed_at": "2026-12-14T18:09:54+00:00",
+   "capability_areas": [],
+   "customer_evidence": "Not yet evidenced",
+   "profile_url": "vendors/cuvva.html"
+  },
+  {
+   "vendor_id": "cyberwrite",
+   "name": "Cyberwrite",
+   "website": "https://cyberwrite.com",
+   "summary": "Cyberwrite sells a cyber risk analytics platform, including company-level risk scoring, catastrophe modeling and a cyber-risk LLM, to insurers, MGAs, brokers and reinsurers for cyber underwriting.",
+   "hq_country": "IL",
+   "regions_served": [],
+   "data_residency": [],
+   "readiness_score": 51,
+   "disclosure": null,
+   "last_reviewed_at": "2026-12-07T12:22:19+00:00",
+   "capability_areas": [
+    "analytics",
+    "underwriting"
+   ],
+   "customer_evidence": "Not yet evidenced",
+   "profile_url": "vendors/cyberwrite.html"
+  },
+  {
+   "vendor_id": "cytora",
+   "name": "Cytora",
+   "website": "https://www.cytora.com",
+   "summary": "Cytora sells an AI-based risk digitization and workflow automation platform that processes new business, renewal, mid-term adjustment and claims submissions for commercial insurers, brokers, MGAs and reinsurers.",
+   "hq_country": "UK",
+   "regions_served": [],
+   "data_residency": [],
+   "readiness_score": 27,
+   "disclosure": null,
+   "last_reviewed_at": "2026-11-29T19:07:16+00:00",
+   "capability_areas": [
+    "claims",
+    "underwriting"
+   ],
+   "customer_evidence": "Strong",
+   "profile_url": "vendors/cytora.html"
+  },
+  {
+   "vendor_id": "descartes-underwriting",
+   "name": "Descartes Underwriting",
+   "website": "https://descartesunderwriting.com",
+   "summary": "Descartes Underwriting is an MGA, with an affiliated licensed European insurer, that designs parametric insurance and reinsurance products for climate, cyber and emerging risks, distributed through corporate insurance brokers.",
+   "hq_country": "FR",
+   "regions_served": [
+    "AF",
+    "EU",
+    "GLOBAL",
+    "UK",
+    "US"
+   ],
+   "data_residency": [],
+   "readiness_score": 0,
+   "disclosure": null,
+   "last_reviewed_at": "2026-12-14T18:09:54+00:00",
+   "capability_areas": [
+    "agri",
+    "reinsurance"
+   ],
+   "customer_evidence": "Limited",
+   "profile_url": "vendors/descartes-underwriting.html"
+  },
+  {
+   "vendor_id": "duckcreek",
+   "name": "Duck Creek Technologies",
+   "website": "https://www.duckcreek.com",
+   "summary": "Duck Creek Technologies sells a cloud-native SaaS core platform for P&C insurers covering policy, rating, billing, claims and underwriting, plus agentic AI applications, payments, distribution management and reinsurance modules.",
+   "hq_country": "US",
+   "regions_served": [
+    "EU",
+    "GLOBAL",
+    "UK",
+    "US"
+   ],
+   "data_residency": [],
+   "readiness_score": 28,
+   "disclosure": null,
+   "last_reviewed_at": "2026-12-14T18:09:54+00:00",
+   "capability_areas": [
+    "analytics",
+    "billing",
+    "claims",
+    "compliance",
+    "customer",
+    "distribution",
+    "policy",
+    "product",
+    "reinsurance",
+    "underwriting"
+   ],
+   "customer_evidence": "Strong",
+   "profile_url": "vendors/duckcreek.html"
+  },
+  {
+   "vendor_id": "eagleview",
+   "name": "EagleView",
+   "website": "https://www.eagleview.com",
+   "summary": "Eagleview sells aerial imagery, property data, measurement reports and AI-based property intelligence to insurers, governments, roofing, solar, utilities and other industries.",
+   "hq_country": "US",
+   "regions_served": [
+    "UK",
+    "US"
+   ],
+   "data_residency": [],
+   "readiness_score": 4,
+   "disclosure": null,
+   "last_reviewed_at": "2026-12-14T18:09:54+00:00",
+   "capability_areas": [
+    "claims",
+    "underwriting"
+   ],
+   "customer_evidence": "Not yet evidenced",
+   "profile_url": "vendors/eagleview.html"
+  },
+  {
+   "vendor_id": "earnix",
+   "name": "Earnix",
+   "website": "https://earnix.com",
+   "summary": "Earnix sells a SaaS platform for insurance pricing, rating, underwriting and customer engagement decisioning to insurance carriers, and pricing software to banks and lenders.",
+   "hq_country": "IL",
+   "regions_served": [
+    "EU",
+    "US"
+   ],
+   "data_residency": [],
+   "readiness_score": 11,
+   "disclosure": null,
+   "last_reviewed_at": "2026-12-14T18:09:54+00:00",
+   "capability_areas": [
+    "analytics",
+    "product",
+    "underwriting"
+   ],
+   "customer_evidence": "Strong",
+   "profile_url": "vendors/earnix.html"
+  },
+  {
+   "vendor_id": "ebaotech",
+   "name": "eBaoTech",
+   "website": "https://www.ebaotech.com",
+   "summary": "eBaoTech provides insurance core system software, including policy administration, billing and reinsurance applications with source code libraries and frameworks, to insurance carriers, agents and brokers.",
+   "hq_country": "SG",
+   "regions_served": [
+    "EU",
+    "GLOBAL"
+   ],
+   "data_residency": [],
+   "readiness_score": 0,
+   "disclosure": null,
+   "last_reviewed_at": "2026-12-14T18:09:54+00:00",
+   "capability_areas": [
+    "billing",
+    "policy",
+    "reinsurance"
+   ],
+   "customer_evidence": "Moderate",
+   "profile_url": "vendors/ebaotech.html"
+  },
+  {
+   "vendor_id": "eis",
+   "name": "EIS",
+   "website": "https://www.eisgroup.com",
+   "summary": "EIS sells a SaaS core insurance platform (EIS OneSuite) covering policy administration, billing, claims, customer management and AI-based fraud detection to insurers in P&C, life and annuities, group benefits and pet insurance.",
+   "hq_country": "US",
+   "regions_served": [
+    "GLOBAL"
+   ],
+   "data_residency": [],
+   "readiness_score": 19,
+   "disclosure": null,
+   "last_reviewed_at": "2026-12-14T18:09:54+00:00",
+   "capability_areas": [
+    "billing",
+    "claims",
+    "customer",
+    "distribution",
+    "fraud",
+    "policy",
+    "product",
+    "underwriting"
+   ],
+   "customer_evidence": "Moderate",
+   "profile_url": "vendors/eis.html"
+  },
+  {
+   "vendor_id": "fadata",
+   "name": "FADATA",
+   "website": "https://fadata.eu",
+   "summary": "",
+   "hq_country": "BG",
+   "regions_served": [],
+   "data_residency": [],
+   "readiness_score": 0,
+   "disclosure": null,
+   "last_reviewed_at": "2026-11-30T11:54:45+00:00",
+   "capability_areas": [],
+   "customer_evidence": "Not yet evidenced",
+   "profile_url": "vendors/fadata.html"
+  },
+  {
+   "vendor_id": "federato",
+   "name": "Federato",
+   "website": "https://www.federato.ai",
+   "summary": "Federato sells an AI-based insurance core platform covering policy administration, billing, claims, product configuration, underwriting portfolio steering and broker portals to commercial and specialty carriers, MGAs and London Market firms.",
+   "hq_country": "US",
+   "regions_served": [
+    "UK"
+   ],
+   "data_residency": [],
+   "readiness_score": 13,
+   "disclosure": null,
+   "last_reviewed_at": "2026-11-30T11:54:45+00:00",
+   "capability_areas": [
+    "analytics",
+    "billing",
+    "claims",
+    "distribution",
+    "policy",
+    "product",
+    "underwriting"
+   ],
+   "customer_evidence": "Moderate",
+   "profile_url": "vendors/federato.html"
+  },
+  {
+   "vendor_id": "fineos",
+   "name": "FINEOS",
+   "website": "https://www.fineos.com",
+   "summary": "FINEOS sells a SaaS core insurance platform covering policy administration, billing, claims, absence management, rating and underwriting to life, accident and health and employee benefits insurers.",
+   "hq_country": "IE",
+   "regions_served": [
+    "EU",
+    "GLOBAL",
+    "UK",
+    "US"
+   ],
+   "data_residency": [],
+   "readiness_score": 0,
+   "disclosure": null,
+   "last_reviewed_at": "2026-12-07T12:22:19+00:00",
+   "capability_areas": [
+    "analytics",
+    "billing",
+    "claims",
+    "distribution",
+    "policy",
+    "product",
+    "underwriting"
+   ],
+   "customer_evidence": "Strong",
+   "profile_url": "vendors/fineos.html"
+  },
+  {
+   "vendor_id": "flock",
+   "name": "Flock",
+   "website": "https://flockcover.com",
+   "summary": "Flock is a UK-based provider of connected commercial motor fleet insurance, distributed through brokers. It includes a fleet portal for policy administration, claims reporting, telematics-based safety insights and an AI assistant called Jay.",
+   "hq_country": "UK",
+   "regions_served": [
+    "UK"
+   ],
+   "data_residency": [],
+   "readiness_score": 4,
+   "disclosure": null,
+   "last_reviewed_at": "2026-11-29T19:07:17+00:00",
+   "capability_areas": [
+    "claims",
+    "policy"
+   ],
+   "customer_evidence": "Moderate",
+   "profile_url": "vendors/flock.html"
+  },
+  {
+   "vendor_id": "friss",
+   "name": "FRISS",
+   "website": "https://www.friss.com",
+   "summary": "FRISS sells fraud detection, risk scoring, SIU investigation, sanctions/PEP screening and claims media forensics software to P&C insurers.",
+   "hq_country": "EU",
+   "regions_served": [
+    "EU",
+    "GLOBAL"
+   ],
+   "data_residency": null,
+   "readiness_score": 9,
+   "disclosure": null,
+   "last_reviewed_at": "2026-11-22T19:30:56+00:00",
+   "capability_areas": [
+    "claims",
+    "compliance",
+    "fraud",
+    "underwriting"
+   ],
+   "customer_evidence": "Strong",
+   "profile_url": "vendors/friss.html"
+  },
+  {
+   "vendor_id": "fwd",
+   "name": "FWD",
+   "website": "https://www.fwd.com",
+   "summary": "FWD Group is an insurer.",
+   "hq_country": "HK",
+   "regions_served": [],
+   "data_residency": [],
+   "readiness_score": 19,
+   "disclosure": null,
+   "last_reviewed_at": "2026-11-29T19:07:17+00:00",
+   "capability_areas": [],
+   "customer_evidence": "Not yet evidenced",
+   "profile_url": "vendors/fwd.html"
+  },
+  {
+   "vendor_id": "getsafe",
+   "name": "Getsafe",
+   "website": "https://www.hellogetsafe.com",
+   "summary": "Getsafe is a digital, app-based insurance provider selling liability, contents, legal protection, health, dental, pet, term life, income protection and pension products directly to consumers in Germany and Austria.",
+   "hq_country": "DE",
+   "regions_served": [
+    "EU",
+    "UK"
+   ],
+   "data_residency": [],
+   "readiness_score": 4,
+   "disclosure": null,
+   "last_reviewed_at": "2026-12-14T18:09:54+00:00",
+   "capability_areas": [],
+   "customer_evidence": "Not yet evidenced",
+   "profile_url": "vendors/getsafe.html"
+  },
+  {
+   "vendor_id": "gigacover",
+   "name": "Gigacover",
+   "website": "https://gigacover.com",
+   "summary": "Gigacover provides embedded insurance programs (motor excess reduction, work injury compensation, personal accident, cyber and fraud cover) and white-label insurance microsite software for platform operators, fleet operators and insurers.",
+   "hq_country": "SG",
+   "regions_served": [],
+   "data_residency": [],
+   "readiness_score": 0,
+   "disclosure": null,
+   "last_reviewed_at": "2026-12-07T12:22:19+00:00",
+   "capability_areas": [
+    "claims",
+    "customer",
+    "distribution"
+   ],
+   "customer_evidence": "Not yet evidenced",
+   "profile_url": "vendors/gigacover.html"
+  },
+  {
+   "vendor_id": "gradient-ai",
+   "name": "Gradient AI",
+   "website": "https://www.gradientai.com",
+   "summary": "Gradient AI sells an AI-based decision-intelligence platform for underwriting, claims and portfolio risk analysis in health and property & casualty insurance to carriers, MGAs/MGUs, TPAs, PEOs and pooled risk groups.",
+   "hq_country": "US",
+   "regions_served": [
+    "US"
+   ],
+   "data_residency": [],
+   "readiness_score": 9,
+   "disclosure": null,
+   "last_reviewed_at": "2026-12-07T12:22:19+00:00",
+   "capability_areas": [
+    "analytics",
+    "claims",
+    "product",
+    "underwriting"
+   ],
+   "customer_evidence": "Not yet evidenced",
+   "profile_url": "vendors/gradient-ai.html"
+  },
+  {
+   "vendor_id": "guidewire",
+   "name": "Guidewire",
+   "website": "https://www.guidewire.com",
+   "summary": "",
+   "hq_country": "US",
+   "regions_served": [],
+   "data_residency": null,
+   "readiness_score": 0,
+   "disclosure": null,
+   "last_reviewed_at": "2026-11-22T19:30:56+00:00",
+   "capability_areas": [],
+   "customer_evidence": "Strong",
+   "profile_url": "vendors/guidewire.html"
+  },
+  {
+   "vendor_id": "hedvig",
+   "name": "Hedvig",
+   "website": "https://www.hedvig.com",
+   "summary": "Hedvig is a digital insurer that sells home, car, pet and accident insurance to consumers through an app, and offers embedded and linked insurance integrations to partners such as property owners, real estate agents, car dealers and student organisations.",
+   "hq_country": "SE",
+   "regions_served": [],
+   "data_residency": [],
+   "readiness_score": 2,
+   "disclosure": null,
+   "last_reviewed_at": "2026-12-14T18:09:54+00:00",
+   "capability_areas": [
+    "claims",
+    "distribution"
+   ],
+   "customer_evidence": "Limited",
+   "profile_url": "vendors/hedvig.html"
+  },
+  {
+   "vendor_id": "helpoo",
+   "name": "Helpoo",
+   "website": "https://www.helpoo.app",
+   "summary": "Helpoo's website provides a contact form and the tagline \"Innovate Your Mobile Experience\" but does not describe its products or customers.",
+   "hq_country": "EG",
+   "regions_served": [],
+   "data_residency": null,
+   "readiness_score": 5,
+   "disclosure": null,
+   "last_reviewed_at": "2026-11-24T17:43:32+00:00",
+   "capability_areas": [],
+   "customer_evidence": "Not yet evidenced",
+   "profile_url": "vendors/helpoo.html"
+  },
+  {
+   "vendor_id": "hepstar",
+   "name": "Hepstar",
+   "website": "https://www.hepstar.com",
+   "summary": "Hepstar sells a travel ancillary distribution platform that lets travel brands offer travel insurance and other travel extras from multiple suppliers through a single API, white-label or agent-portal integration.",
+   "hq_country": "ZA",
+   "regions_served": [
+    "ZA"
+   ],
+   "data_residency": [],
+   "readiness_score": 0,
+   "disclosure": null,
+   "last_reviewed_at": "2026-12-14T18:09:54+00:00",
+   "capability_areas": [
+    "distribution"
+   ],
+   "customer_evidence": "Moderate",
+   "profile_url": "vendors/hepstar.html"
+  },
+  {
+   "vendor_id": "hi-marley",
+   "name": "Hi Marley",
+   "website": "https://www.himarley.com",
+   "summary": "Hi Marley sells a text-based communication platform with conversational FNOL and claims automation features to P&C insurance carriers and TPAs.",
+   "hq_country": "US",
+   "regions_served": [
+    "US"
+   ],
+   "data_residency": [
+    "US"
+   ],
+   "readiness_score": 6,
+   "disclosure": null,
+   "last_reviewed_at": "2026-11-30T11:54:46+00:00",
+   "capability_areas": [
+    "claims",
+    "customer"
+   ],
+   "customer_evidence": "Moderate",
+   "profile_url": "vendors/hi-marley.html"
+  },
+  {
+   "vendor_id": "hyperexponential",
+   "name": "hyperexponential",
+   "website": "https://www.hyperexponential.com",
+   "summary": "hyperexponential (hx) sells a pricing and underwriting platform with AI agents for commercial P&C insurers, reinsurers, MGAs and Lloyd's syndicates.",
+   "hq_country": "UK",
+   "regions_served": [
+    "US"
+   ],
+   "data_residency": [],
+   "readiness_score": 12,
+   "disclosure": null,
+   "last_reviewed_at": "2026-12-14T18:09:54+00:00",
+   "capability_areas": [
+    "analytics",
+    "compliance",
+    "product",
+    "reinsurance",
+    "underwriting"
+   ],
+   "customer_evidence": "Moderate",
+   "profile_url": "vendors/hyperexponential.html"
+  },
+  {
+   "vendor_id": "igloo",
+   "name": "Igloo",
+   "website": "https://igloo.co",
+   "summary": "Igloo is a branding and web development studio that designs brands, websites and digital platforms for companies across sectors; the page describes no insurance-specific products.",
+   "hq_country": "SG",
+   "regions_served": [],
+   "data_residency": [],
+   "readiness_score": 4,
+   "disclosure": null,
+   "last_reviewed_at": "2026-11-30T11:54:46+00:00",
+   "capability_areas": [],
+   "customer_evidence": "Not yet evidenced",
+   "profile_url": "vendors/igloo.html"
+  },
+  {
+   "vendor_id": "inclusivity",
+   "name": "Inclusivity Solutions",
+   "website": "https://inclusivitysolutions.com",
+   "summary": "Inclusivity Solutions provides ASPin, an open API-based digital insurance platform for embedded insurance distribution and policy administration, to insurers, brokers, bancassurers and distribution partners such as telcos, banks, MFIs and fintechs in Africa.",
+   "hq_country": "ZA",
+   "regions_served": [
+    "BW",
+    "GH",
+    "KE",
+    "RW",
+    "UG",
+    "ZA",
+    "ZM"
+   ],
+   "data_residency": null,
+   "readiness_score": 5,
+   "disclosure": null,
+   "last_reviewed_at": "2026-11-23T10:33:44+00:00",
+   "capability_areas": [
+    "analytics",
+    "billing",
+    "distribution",
+    "microinsurance",
+    "policy"
+   ],
+   "customer_evidence": "Moderate",
+   "profile_url": "vendors/inclusivity.html"
+  },
+  {
+   "vendor_id": "insdi",
+   "name": "insdi",
+   "website": "https://insdi.com",
+   "summary": "",
+   "hq_country": "ZA",
+   "regions_served": [],
+   "data_residency": null,
+   "readiness_score": 0,
+   "disclosure": "insdi is founded by the director of New Ocean Solutions, publisher of this radar.",
+   "last_reviewed_at": "2026-11-22T19:30:56+00:00",
+   "capability_areas": [],
+   "customer_evidence": "Not yet evidenced",
+   "profile_url": "vendors/insdi.html"
+  },
+  {
+   "vendor_id": "insly",
+   "name": "Insly",
+   "website": "https://insly.com",
+   "summary": "Insly sells modular low-code insurance software covering product building, rating, broker, direct and embedded distribution, accounting and reporting, and claims management to MGAs, insurers and brokers.",
+   "hq_country": "EE",
+   "regions_served": [
+    "US"
+   ],
+   "data_residency": [],
+   "readiness_score": 4,
+   "disclosure": null,
+   "last_reviewed_at": "2026-12-07T12:22:19+00:00",
+   "capability_areas": [
+    "claims",
+    "distribution",
+    "fraud",
+    "policy",
+    "product",
+    "underwriting"
+   ],
+   "customer_evidence": "Strong",
+   "profile_url": "vendors/insly.html"
+  },
+  {
+   "vendor_id": "instanda",
+   "name": "INSTANDA",
+   "website": "https://instanda.com",
+   "summary": "INSTANDA sells a no-code, SaaS policy administration and digital distribution platform, with product configuration, rating and underwriting tools, to insurance carriers and MGAs.",
+   "hq_country": "UK",
+   "regions_served": [
+    "GLOBAL",
+    "UK",
+    "US"
+   ],
+   "data_residency": [],
+   "readiness_score": 6,
+   "disclosure": null,
+   "last_reviewed_at": "2026-12-07T12:22:19+00:00",
+   "capability_areas": [
+    "claims",
+    "customer",
+    "distribution",
+    "policy",
+    "product",
+    "underwriting"
+   ],
+   "customer_evidence": "Moderate",
+   "profile_url": "vendors/instanda.html"
+  },
+  {
+   "vendor_id": "insurancedekho",
+   "name": "InsuranceDekho",
+   "website": "https://www.insurancedekho.com",
+   "summary": "InsuranceDekho, operated by IRDAI-licensed direct broker D2C Insurance Broking Private Limited, runs an online platform where individuals in India compare and buy car, bike, health, life, term, investment and travel insurance from multiple insurers.",
+   "hq_country": "IN",
+   "regions_served": [],
+   "data_residency": [],
+   "readiness_score": 19,
+   "disclosure": null,
+   "last_reviewed_at": "2026-12-14T18:09:54+00:00",
+   "capability_areas": [
+    "distribution"
+   ],
+   "customer_evidence": "Limited",
+   "profile_url": "vendors/insurancedekho.html"
+  },
+  {
+   "vendor_id": "insurancemarket-ae",
+   "name": "InsuranceMarket.ae",
+   "website": "https://insurancemarket.ae",
+   "summary": "InsuranceMarket.ae is a Dubai-based licensed insurance broker that runs an online platform for individuals and businesses in the UAE to compare and buy policies from partner insurers.",
+   "hq_country": "AE",
+   "regions_served": [],
+   "data_residency": [
+    "ME"
+   ],
+   "readiness_score": 47,
+   "disclosure": null,
+   "last_reviewed_at": "2026-12-14T18:09:54+00:00",
+   "capability_areas": [
+    "distribution"
+   ],
+   "customer_evidence": "Moderate",
+   "profile_url": "vendors/insurancemarket-ae.html"
+  },
+  {
+   "vendor_id": "insure-tech-za",
+   "name": "Insure Tech",
+   "website": "https://insuretech.co.za",
+   "summary": "Insure Tech builds insurance websites, comparative quoting tools and SaaS policy administration software for short-term insurers and intermediaries in South Africa.",
+   "hq_country": "ZA",
+   "regions_served": [
+    "ZA"
+   ],
+   "data_residency": [],
+   "readiness_score": 19,
+   "disclosure": null,
+   "last_reviewed_at": "2026-12-14T18:09:54+00:00",
+   "capability_areas": [
+    "billing",
+    "distribution",
+    "policy"
+   ],
+   "customer_evidence": "Not yet evidenced",
+   "profile_url": "vendors/insure-tech-za.html"
+  },
+  {
+   "vendor_id": "insurity",
+   "name": "Insurity",
+   "website": "https://insurity.com",
+   "summary": "Insurity sells core insurance software for P&C insurers, MGAs and TPAs, including policy administration, rating, billing, claims, premium audit and geospatial risk analytics.",
+   "hq_country": "US",
+   "regions_served": [
+    "US"
+   ],
+   "data_residency": [],
+   "readiness_score": 0,
+   "disclosure": null,
+   "last_reviewed_at": "2026-11-29T19:07:17+00:00",
+   "capability_areas": [
+    "analytics",
+    "billing",
+    "claims",
+    "compliance",
+    "customer",
+    "fraud",
+    "policy",
+    "product",
+    "underwriting"
+   ],
+   "customer_evidence": "Strong",
+   "profile_url": "vendors/insurity.html"
+  },
+  {
+   "vendor_id": "integrity-software",
+   "name": "Integrity Software",
+   "website": "https://www.integrity.co.za",
+   "summary": "Integrity Software sells policy administration software covering policy management, claims, billing and finance, plus implementation and consulting services, to insurers, underwriting managers and brokers in South Africa.",
+   "hq_country": "ZA",
+   "regions_served": [
+    "ZA"
+   ],
+   "data_residency": [
+    "ZA"
+   ],
+   "readiness_score": 7,
+   "disclosure": null,
+   "last_reviewed_at": "2026-11-29T19:07:17+00:00",
+   "capability_areas": [
+    "billing",
+    "claims",
+    "distribution",
+    "policy"
+   ],
+   "customer_evidence": "Moderate",
+   "profile_url": "vendors/integrity-software.html"
+  },
+  {
+   "vendor_id": "ivans",
+   "name": "Ivans",
+   "website": "https://www.ivans.com",
+   "summary": "Ivans sells a connectivity network and software that link insurance agencies, carriers and MGAs for workflows such as appetite, submissions and quoting, book roll, document delivery, claims communications and servicing.",
+   "hq_country": "US",
+   "regions_served": [],
+   "data_residency": [],
+   "readiness_score": 8,
+   "disclosure": null,
+   "last_reviewed_at": "2026-12-14T18:09:54+00:00",
+   "capability_areas": [
+    "distribution"
+   ],
+   "customer_evidence": "Strong",
+   "profile_url": "vendors/ivans.html"
+  },
+  {
+   "vendor_id": "justos",
+   "name": "Justos",
+   "website": "https://www.justos.com.br",
+   "summary": "Justos is a Brazilian digital auto insurance provider that sells telematics-based car insurance with driving-behaviour discounts to consumers through partner brokers and a mobile app.",
+   "hq_country": "BR",
+   "regions_served": [],
+   "data_residency": [],
+   "readiness_score": 0,
+   "disclosure": null,
+   "last_reviewed_at": "2026-12-07T12:22:19+00:00",
+   "capability_areas": [],
+   "customer_evidence": "Not yet evidenced",
+   "profile_url": "vendors/justos.html"
+  },
+  {
+   "vendor_id": "kalepa",
+   "name": "Kalepa",
+   "website": "https://kalepa.com",
+   "summary": "Kalepa sells an AI underwriting platform covering submission ingestion, clearance, triage, risk analysis, rating, quote and bind, and portfolio management to insurance carriers, MGAs, mutuals and brokers.",
+   "hq_country": "US",
+   "regions_served": [],
+   "data_residency": [],
+   "readiness_score": 12,
+   "disclosure": null,
+   "last_reviewed_at": "2026-12-07T12:22:19+00:00",
+   "capability_areas": [
+    "product",
+    "underwriting"
+   ],
+   "customer_evidence": "Moderate",
+   "profile_url": "vendors/kalepa.html"
+  },
+  {
+   "vendor_id": "kasko",
+   "name": "KASKO",
+   "website": "https://www.kasko.io",
+   "summary": "KASKO provides a modular no-/low-code digital insurance platform for product configuration, distribution, policy administration, payments and FNOL, alongside technology delivery, EU market access, advisory and recruitment services for insurers, MGAs, reinsurers, brokers and banks.",
+   "hq_country": "LV",
+   "regions_served": [
+    "EU",
+    "UK"
+   ],
+   "data_residency": [],
+   "readiness_score": 27,
+   "disclosure": null,
+   "last_reviewed_at": "2026-11-30T11:54:46+00:00",
+   "capability_areas": [
+    "billing",
+    "claims",
+    "policy",
+    "product",
+    "underwriting"
+   ],
+   "customer_evidence": "Not yet evidenced",
+   "profile_url": "vendors/kasko.html"
+  },
+  {
+   "vendor_id": "laka",
+   "name": "Laka",
+   "website": "https://laka.co",
+   "summary": "Laka sells collective bicycle insurance and accident and injury cover to cyclists in the UK, with claim costs shared monthly among policyholders.",
+   "hq_country": "UK",
+   "regions_served": [
+    "UK"
+   ],
+   "data_residency": [
+    "UK"
+   ],
+   "readiness_score": 2,
+   "disclosure": null,
+   "last_reviewed_at": "2026-12-07T12:22:19+00:00",
+   "capability_areas": [],
+   "customer_evidence": "Not yet evidenced",
+   "profile_url": "vendors/laka.html"
+  },
+  {
+   "vendor_id": "lami",
+   "name": "Lami",
+   "website": "https://lami.world",
+   "summary": "Lami is a Kenya-based digital insurance platform that lets insurance agents and brokers compare quotes from multiple underwriters, sell policies, and manage renewals, payments and claims.",
+   "hq_country": "KE",
+   "regions_served": [
+    "KE"
+   ],
+   "data_residency": null,
+   "readiness_score": 0,
+   "disclosure": null,
+   "last_reviewed_at": "2026-11-22T19:30:56+00:00",
+   "capability_areas": [
+    "distribution"
+   ],
+   "customer_evidence": "Not yet evidenced",
+   "profile_url": "vendors/lami.html"
+  },
+  {
+   "vendor_id": "lassie",
+   "name": "Lassie",
+   "website": "https://www.lassie.co",
+   "summary": "Lassie AB is a Swedish insurance intermediary that sells digital dog and cat insurance to pet owners through an app, with Dina F\u00f6rs\u00e4kring AB as the insurer.",
+   "hq_country": "SE",
+   "regions_served": [],
+   "data_residency": [],
+   "readiness_score": 7,
+   "disclosure": null,
+   "last_reviewed_at": "2026-12-14T18:09:54+00:00",
+   "capability_areas": [],
+   "customer_evidence": "Not yet evidenced",
+   "profile_url": "vendors/lassie.html"
+  },
+  {
+   "vendor_id": "ledgebrook",
+   "name": "Ledgebrook",
+   "website": "https://www.ledgebrook.com",
+   "summary": "Ledgebrook is an excess and surplus (E&S) lines MGA that underwrites general liability, professional liability and cyber insurance for businesses, distributed through wholesale brokers.",
+   "hq_country": "US",
+   "regions_served": [],
+   "data_residency": [],
+   "readiness_score": 0,
+   "disclosure": null,
+   "last_reviewed_at": "2026-12-07T12:22:19+00:00",
+   "capability_areas": [],
+   "customer_evidence": "Moderate",
+   "profile_url": "vendors/ledgebrook.html"
+  },
+  {
+   "vendor_id": "luko",
+   "name": "Luko",
+   "website": "https://www.luko.eu",
+   "summary": "Luko by Allianz Direct is a trading brand of Allianz Direct Versicherungs-AG that sells home, motor and travel insurance online directly to consumers in France.",
+   "hq_country": "FR",
+   "regions_served": [
+    "EU"
+   ],
+   "data_residency": [],
+   "readiness_score": 2,
+   "disclosure": null,
+   "last_reviewed_at": "2026-12-07T12:22:19+00:00",
+   "capability_areas": [],
+   "customer_evidence": "Not yet evidenced",
+   "profile_url": "vendors/luko.html"
+  },
+  {
+   "vendor_id": "majesco",
+   "name": "Majesco",
+   "website": "https://www.majesco.com",
+   "summary": "Majesco sells cloud-based core policy, billing and claims platforms and related underwriting, rating and distribution solutions to P&C and life, annuity and health insurers, MGAs/MGUs, TPAs and retirement and pension organizations.",
+   "hq_country": "US",
+   "regions_served": [],
+   "data_residency": null,
+   "readiness_score": 17,
+   "disclosure": null,
+   "last_reviewed_at": "2026-11-22T19:30:57+00:00",
+   "capability_areas": [
+    "billing",
+    "claims",
+    "distribution",
+    "health",
+    "policy",
+    "product",
+    "underwriting"
+   ],
+   "customer_evidence": "Moderate",
+   "profile_url": "vendors/majesco.html"
+  },
+  {
+   "vendor_id": "marshmallow",
+   "name": "Marshmallow",
+   "website": "https://www.marshmallow.com",
+   "summary": "Marshmallow is a UK-based, FCA-regulated insurer that sells car, van and home insurance and car finance directly to consumers, with a focus on people who have moved to the UK.",
+   "hq_country": "UK",
+   "regions_served": [
+    "UK"
+   ],
+   "data_residency": [],
+   "readiness_score": 5,
+   "disclosure": null,
+   "last_reviewed_at": "2026-12-07T12:22:19+00:00",
+   "capability_areas": [],
+   "customer_evidence": "Not yet evidenced",
+   "profile_url": "vendors/marshmallow.html"
+  },
+  {
+   "vendor_id": "mesassurances",
+   "name": "MesAssurances.ma",
+   "website": "https://www.mesassurances.ma",
+   "summary": "MesAssurances.ma is a Moroccan online platform that collects insurance quote requests from individuals and businesses and passes them to partner ACAPS-licensed insurance intermediaries.",
+   "hq_country": "MA",
+   "regions_served": [
+    "MA"
+   ],
+   "data_residency": [],
+   "readiness_score": 5,
+   "disclosure": null,
+   "last_reviewed_at": "2026-12-07T12:22:19+00:00",
+   "capability_areas": [
+    "customer",
+    "distribution"
+   ],
+   "customer_evidence": "Moderate",
+   "profile_url": "vendors/mesassurances.html"
+  },
+  {
+   "vendor_id": "mic-global",
+   "name": "MIC Global",
+   "website": "https://micglobal.com",
+   "summary": "MIC Global is a digital insurer that sells embedded income protection insurance (MiIncome) to digital platforms such as banks, fintechs, gig, mobility, real estate and telco businesses for distribution to their users.",
+   "hq_country": "US",
+   "regions_served": [
+    "AF",
+    "UK",
+    "US"
+   ],
+   "data_residency": [],
+   "readiness_score": 0,
+   "disclosure": null,
+   "last_reviewed_at": "2026-11-29T19:07:17+00:00",
+   "capability_areas": [
+    "agri",
+    "claims",
+    "distribution",
+    "fraud",
+    "product",
+    "underwriting"
+   ],
+   "customer_evidence": "Limited",
+   "profile_url": "vendors/mic-global.html"
+  },
+  {
+   "vendor_id": "mitchell",
+   "name": "Mitchell International",
+   "website": "https://www.mitchell.com",
+   "summary": "Mitchell International sells auto physical damage claims management, estimating, total loss and collision repair software to auto insurers, collision repairers and vehicle manufacturers (OEMs).",
+   "hq_country": "US",
+   "regions_served": [
+    "US"
+   ],
+   "data_residency": [],
+   "readiness_score": 0,
+   "disclosure": null,
+   "last_reviewed_at": "2026-12-07T12:22:19+00:00",
+   "capability_areas": [
+    "claims"
+   ],
+   "customer_evidence": "Limited",
+   "profile_url": "vendors/mitchell.html"
+  },
+  {
+   "vendor_id": "mulberri",
+   "name": "Mulberri",
+   "website": "https://mulberri.com",
+   "summary": "Mulberri sells a digital group purchasing and procurement platform (eGPO), delivered as a managed service, to private equity firms and their portfolio businesses; it is not an insurance technology product.",
+   "hq_country": "ZA",
+   "regions_served": [
+    "EU",
+    "UK",
+    "US"
+   ],
+   "data_residency": [],
+   "readiness_score": 20,
+   "disclosure": null,
+   "last_reviewed_at": "2026-12-14T18:09:54+00:00",
+   "capability_areas": [],
+   "customer_evidence": "Limited",
+   "profile_url": "vendors/mulberri.html"
+  },
+  {
+   "vendor_id": "mycover",
+   "name": "MyCover.ai",
+   "website": "https://mycover.ai",
+   "summary": "MyCover.ai sells embedded insurance infrastructure (API, SDKs, low-code tools and a dashboard platform) that lets African businesses distribute insurers' products, plus AI-based vehicle inspection and claims handling tools for businesses and insurers.",
+   "hq_country": "NG",
+   "regions_served": [
+    "AF",
+    "NG"
+   ],
+   "data_residency": [],
+   "readiness_score": 30,
+   "disclosure": null,
+   "last_reviewed_at": "2026-11-29T19:07:17+00:00",
+   "capability_areas": [
+    "claims",
+    "distribution",
+    "fraud",
+    "policy",
+    "product"
+   ],
+   "customer_evidence": "Moderate",
+   "profile_url": "vendors/mycover.html"
+  },
+  {
+   "vendor_id": "naked",
+   "name": "Naked Insurance",
+   "website": "https://www.naked.insure",
+   "summary": "Naked Insurance is a South African authorised financial services provider that sells app-based car, home, contents, pet and single-item insurance directly to consumers, underwritten by Hollard Specialist Insurance.",
+   "hq_country": "ZA",
+   "regions_served": [
+    "ZA"
+   ],
+   "data_residency": null,
+   "readiness_score": 5,
+   "disclosure": null,
+   "last_reviewed_at": "2026-11-22T19:30:57+00:00",
+   "capability_areas": [],
+   "customer_evidence": "Not yet evidenced",
+   "profile_url": "vendors/naked.html"
+  },
+  {
+   "vendor_id": "nearmap",
+   "name": "Nearmap",
+   "website": "https://www.nearmap.com",
+   "summary": "Nearmap sells aerial imagery and AI-derived property data, risk scores and applications to P&C insurers, government agencies and architecture, engineering and construction firms.",
+   "hq_country": "AU",
+   "regions_served": [
+    "US"
+   ],
+   "data_residency": [],
+   "readiness_score": 19,
+   "disclosure": null,
+   "last_reviewed_at": "2026-12-14T18:09:54+00:00",
+   "capability_areas": [
+    "claims",
+    "underwriting"
+   ],
+   "customer_evidence": "Moderate",
+   "profile_url": "vendors/nearmap.html"
+  },
+  {
+   "vendor_id": "neosurance",
+   "name": "Neosurance",
+   "website": "https://www.neosurance.eu",
+   "summary": "Neosurance sells a mobile instant-insurance platform, delivered as-a-service, that lets insurers and brands offer insurance to their customers.",
+   "hq_country": "IT",
+   "regions_served": [],
+   "data_residency": [],
+   "readiness_score": 0,
+   "disclosure": null,
+   "last_reviewed_at": "2026-12-07T12:22:19+00:00",
+   "capability_areas": [
+    "distribution"
+   ],
+   "customer_evidence": "Not yet evidenced",
+   "profile_url": "vendors/neosurance.html"
+  },
+  {
+   "vendor_id": "nirvana",
+   "name": "Nirvana Insurance",
+   "website": "https://www.nirvanatech.com",
+   "summary": "Nirvana Insurance is a US commercial trucking insurer that sells telematics-based fleet coverage (auto liability, physical damage, general liability, cargo) through insurance agents and brokers, with an agent quoting platform and a safety data platform.",
+   "hq_country": "US",
+   "regions_served": [
+    "US"
+   ],
+   "data_residency": [],
+   "readiness_score": 5,
+   "disclosure": null,
+   "last_reviewed_at": "2026-12-14T18:09:54+00:00",
+   "capability_areas": [
+    "claims",
+    "distribution",
+    "product",
+    "underwriting"
+   ],
+   "customer_evidence": "Not yet evidenced",
+   "profile_url": "vendors/nirvana.html"
+  },
+  {
+   "vendor_id": "novidea",
+   "name": "Novidea",
+   "website": "https://novidea.com",
+   "summary": "Novidea sells a cloud-based insurance management platform built on Salesforce, covering front, middle and back office functions for insurance brokers, MGAs and coverholders.",
+   "hq_country": "IL",
+   "regions_served": [
+    "UK"
+   ],
+   "data_residency": [],
+   "readiness_score": 23,
+   "disclosure": null,
+   "last_reviewed_at": "2026-12-14T18:09:54+00:00",
+   "capability_areas": [
+    "billing",
+    "distribution",
+    "policy",
+    "product"
+   ],
+   "customer_evidence": "Moderate",
+   "profile_url": "vendors/novidea.html"
+  },
+  {
+   "vendor_id": "octamile",
+   "name": "Octamile",
+   "website": "https://octamile.com",
+   "summary": "Octamile sells embedded insurance APIs, motor claims automation, AI vehicle inspection and vehicle history and valuation data to insurers, brokers and non-insurance businesses in Nigeria and Africa.",
+   "hq_country": "NG",
+   "regions_served": [
+    "AF",
+    "NG"
+   ],
+   "data_residency": [],
+   "readiness_score": 15,
+   "disclosure": null,
+   "last_reviewed_at": "2026-12-14T18:09:54+00:00",
+   "capability_areas": [
+    "claims",
+    "distribution",
+    "fraud",
+    "microinsurance",
+    "underwriting"
+   ],
+   "customer_evidence": "Moderate",
+   "profile_url": "vendors/octamile.html"
+  },
+  {
+   "vendor_id": "oneassure",
+   "name": "OneAssure",
+   "website": "https://www.oneassure.in",
+   "summary": "OneAssure (Prost Insurance Brokers) is an Indian licensed direct insurance broker that helps individuals and families compare, buy, renew and claim health and term life insurance, with advisor support and an AI chatbot.",
+   "hq_country": "IN",
+   "regions_served": [],
+   "data_residency": [
+    "APAC"
+   ],
+   "readiness_score": 11,
+   "disclosure": null,
+   "last_reviewed_at": "2026-12-07T12:22:19+00:00",
+   "capability_areas": [
+    "customer",
+    "distribution"
+   ],
+   "customer_evidence": "Not yet evidenced",
+   "profile_url": "vendors/oneassure.html"
+  },
+  {
+   "vendor_id": "oneinsure",
+   "name": "OneInsure",
+   "website": "https://www.oneinsure.com",
+   "summary": "OneInsure, a trade name of IRDAI-licensed Robinhood Insurance Broker Ltd., compares and sells life, health, motor, home, travel and corporate insurance to Indian consumers, offers claim assistance, and runs a partner program for independent advisors.",
+   "hq_country": "AE",
+   "regions_served": [],
+   "data_residency": [],
+   "readiness_score": 15,
+   "disclosure": null,
+   "last_reviewed_at": "2026-12-14T18:09:54+00:00",
+   "capability_areas": [
+    "customer",
+    "distribution"
+   ],
+   "customer_evidence": "Not yet evidenced",
+   "profile_url": "vendors/oneinsure.html"
+  },
+  {
+   "vendor_id": "oneshield",
+   "name": "OneShield",
+   "website": "https://www.oneshield.com",
+   "summary": "OneShield sells property and casualty core insurance systems (policy, rating, billing, claims, reinsurance), offered as a configurable platform or a managed SaaS service, plus an AI agent platform (AI Hub), to P&C carriers and MGAs.",
+   "hq_country": "US",
+   "regions_served": [
+    "US"
+   ],
+   "data_residency": [],
+   "readiness_score": 13,
+   "disclosure": null,
+   "last_reviewed_at": "2026-12-07T12:22:19+00:00",
+   "capability_areas": [
+    "analytics",
+    "billing",
+    "claims",
+    "compliance",
+    "customer",
+    "distribution",
+    "policy",
+    "product",
+    "reinsurance",
+    "underwriting"
+   ],
+   "customer_evidence": "Strong",
+   "profile_url": "vendors/oneshield.html"
+  },
+  {
+   "vendor_id": "onsurity",
+   "name": "Onsurity",
+   "website": "https://www.onsurity.com",
+   "summary": "Onsurity is a Bengaluru-based employee healthcare platform that sells group health, group personal accident and group term life insurance, bundled with wellness benefits, to Indian businesses as a monthly per-employee membership, acting as an IRDAI-registered corporate agent.",
+   "hq_country": "IN",
+   "regions_served": [],
+   "data_residency": [
+    "APAC"
+   ],
+   "readiness_score": 11,
+   "disclosure": null,
+   "last_reviewed_at": "2026-12-14T18:09:54+00:00",
+   "capability_areas": [
+    "claims",
+    "health"
+   ],
+   "customer_evidence": "Strong",
+   "profile_url": "vendors/onsurity.html"
+  },
+  {
+   "vendor_id": "openinsured",
+   "name": "OpenInsured",
+   "website": "https://www.openinsured.com",
+   "summary": "Open Insurance sells an AI-based insurance data platform that centralizes policies, COIs, SOVs, claims and coverage data and enriches property data for commercial real estate owners, property managers, consultants and brokers.",
+   "hq_country": "US",
+   "regions_served": [
+    "US"
+   ],
+   "data_residency": [],
+   "readiness_score": 4,
+   "disclosure": null,
+   "last_reviewed_at": "2026-12-07T12:22:19+00:00",
+   "capability_areas": [
+    "underwriting"
+   ],
+   "customer_evidence": "Moderate",
+   "profile_url": "vendors/openinsured.html"
+  },
+  {
+   "vendor_id": "ottonova",
+   "name": "Ottonova",
+   "website": "https://www.ottonova.de",
+   "summary": "Ottonova is a German digital private health insurer that sells full and supplementary health insurance to individuals through an app.",
+   "hq_country": "DE",
+   "regions_served": [
+    "EU"
+   ],
+   "data_residency": [
+    "EU"
+   ],
+   "readiness_score": 4,
+   "disclosure": null,
+   "last_reviewed_at": "2026-12-07T12:22:19+00:00",
+   "capability_areas": [],
+   "customer_evidence": "Not yet evidenced",
+   "profile_url": "vendors/ottonova.html"
+  },
+  {
+   "vendor_id": "pasarpolis",
+   "name": "PasarPolis",
+   "website": "https://pasarpolis.io",
+   "summary": "PasarPolis is an insurance technology vendor; the provided page does not describe its products or customers.",
+   "hq_country": "ID",
+   "regions_served": [],
+   "data_residency": [],
+   "readiness_score": 15,
+   "disclosure": null,
+   "last_reviewed_at": "2026-11-30T11:54:46+00:00",
+   "capability_areas": [],
+   "customer_evidence": "Not yet evidenced",
+   "profile_url": "vendors/pasarpolis.html"
+  },
+  {
+   "vendor_id": "pibit-ai",
+   "name": "Pibit.ai",
+   "website": "https://pibit.ai",
+   "summary": "Pibit AI sells an AI underwriting platform to commercial insurance carriers and MGAs, covering submission intake and clearance, document extraction and enrichment, risk triage, rating, quote and bind, and portfolio reporting.",
+   "hq_country": "US",
+   "regions_served": [
+    "US"
+   ],
+   "data_residency": [
+    "US"
+   ],
+   "readiness_score": 15,
+   "disclosure": null,
+   "last_reviewed_at": "2026-12-14T18:09:54+00:00",
+   "capability_areas": [
+    "analytics",
+    "product",
+    "underwriting"
+   ],
+   "customer_evidence": "Moderate",
+   "profile_url": "vendors/pibit-ai.html"
+  },
+  {
+   "vendor_id": "pineapple",
+   "name": "Pineapple",
+   "website": "https://pineapple.co.za",
+   "summary": "Pineapple is a South African authorised financial services provider (FSP 48650) that sells car, per-item and home contents insurance directly to consumers online, underwritten by Old Mutual Alternative Risk Transfer Insure Limited.",
+   "hq_country": "ZA",
+   "regions_served": [
+    "ZA"
+   ],
+   "data_residency": [],
+   "readiness_score": 5,
+   "disclosure": null,
+   "last_reviewed_at": "2026-12-14T18:09:54+00:00",
+   "capability_areas": [],
+   "customer_evidence": "Not yet evidenced",
+   "profile_url": "vendors/pineapple.html"
+  },
+  {
+   "vendor_id": "planck",
+   "name": "Planck",
+   "website": "https://www.planckdata.com",
+   "summary": "Planck, now part of Applied Systems, sells GenAI-based business risk data, classifications and an underwriting risk workbench to commercial insurance carriers.",
+   "hq_country": "IL",
+   "regions_served": [],
+   "data_residency": [],
+   "readiness_score": 0,
+   "disclosure": null,
+   "last_reviewed_at": "2026-12-07T12:22:19+00:00",
+   "capability_areas": [
+    "underwriting"
+   ],
+   "customer_evidence": "Moderate",
+   "profile_url": "vendors/planck.html"
+  },
+  {
+   "vendor_id": "plum",
+   "name": "Plum",
+   "website": "https://www.plumhq.com",
+   "summary": "Plum is an India-based insurance broker and employee benefits platform that provides group health, life and accident insurance, telehealth and wellness services, and benefits administration to employers of all sizes in India.",
+   "hq_country": "IN",
+   "regions_served": [],
+   "data_residency": [],
+   "readiness_score": 9,
+   "disclosure": null,
+   "last_reviewed_at": "2026-12-07T12:22:19+00:00",
+   "capability_areas": [
+    "health"
+   ],
+   "customer_evidence": "Moderate",
+   "profile_url": "vendors/plum.html"
+  },
+  {
+   "vendor_id": "policybazaar",
+   "name": "PolicyBazaar",
+   "website": "https://www.policybazaar.com",
+   "summary": "",
+   "hq_country": "IN",
+   "regions_served": [],
+   "data_residency": [],
+   "readiness_score": 0,
+   "disclosure": null,
+   "last_reviewed_at": "2026-11-29T19:07:17+00:00",
+   "capability_areas": [],
+   "customer_evidence": "Not yet evidenced",
+   "profile_url": "vendors/policybazaar.html"
+  },
+  {
+   "vendor_id": "policyfly",
+   "name": "PolicyFly",
+   "website": "https://www.policyfly.com",
+   "summary": "PolicyFly sells a submission intake, underwriting, policy administration and reporting platform for specialty and E&S insurers, including MGAs, coverholders, carriers and syndicates.",
+   "hq_country": "US",
+   "regions_served": [],
+   "data_residency": [],
+   "readiness_score": 4,
+   "disclosure": null,
+   "last_reviewed_at": "2026-12-07T12:22:19+00:00",
+   "capability_areas": [
+    "analytics",
+    "compliance",
+    "policy",
+    "product",
+    "underwriting"
+   ],
+   "customer_evidence": "Limited",
+   "profile_url": "vendors/policyfly.html"
+  },
+  {
+   "vendor_id": "policyme",
+   "name": "PolicyMe",
+   "website": "https://www.policyme.com",
+   "summary": "PolicyMe is a Canadian digital insurance distributor that sells life, critical illness, health and dental, and home and auto insurance to consumers online, and provides technology and B2B2C solutions for insurers and organizations to embed digital insurance.",
+   "hq_country": "CA",
+   "regions_served": [],
+   "data_residency": [],
+   "readiness_score": 5,
+   "disclosure": null,
+   "last_reviewed_at": "2026-12-07T12:22:19+00:00",
+   "capability_areas": [
+    "distribution",
+    "policy"
+   ],
+   "customer_evidence": "Limited",
+   "profile_url": "vendors/policyme.html"
+  },
+  {
+   "vendor_id": "policystreet",
+   "name": "PolicyStreet",
+   "website": "https://www.policystreet.com",
+   "summary": "PolicyStreet is an insurance technology vendor; the provided page does not state what it sells or to whom.",
+   "hq_country": "MY",
+   "regions_served": [],
+   "data_residency": [],
+   "readiness_score": 15,
+   "disclosure": null,
+   "last_reviewed_at": "2026-12-07T12:22:19+00:00",
+   "capability_areas": [],
+   "customer_evidence": "Not yet evidenced",
+   "profile_url": "vendors/policystreet.html"
+  },
+  {
+   "vendor_id": "pula",
+   "name": "Pula",
+   "website": "https://www.pula-advisors.com",
+   "summary": "Pula provides agricultural index insurance products (area yield and hybrid livestock), farm data services, EUDR compliance services and public-private partnership consulting to insurers, reinsurers, governments and agribusinesses serving smallholder farmers in Africa and Asia.",
+   "hq_country": "CH",
+   "regions_served": [
+    "AF",
+    "BW",
+    "KE",
+    "NA",
+    "NG",
+    "UG",
+    "ZM"
+   ],
+   "data_residency": [],
+   "readiness_score": 5,
+   "disclosure": null,
+   "last_reviewed_at": "2026-11-29T19:09:29+00:00",
+   "capability_areas": [
+    "agri",
+    "claims",
+    "microinsurance",
+    "product",
+    "underwriting"
+   ],
+   "customer_evidence": "Moderate",
+   "profile_url": "vendors/pula.html"
+  },
+  {
+   "vendor_id": "qoala",
+   "name": "Qoala",
+   "website": "https://www.qoala.app",
+   "summary": "Qoala operates an online platform in Indonesia where consumers compare and buy health, life, car and motorcycle insurance products.",
+   "hq_country": "ID",
+   "regions_served": [],
+   "data_residency": [],
+   "readiness_score": 0,
+   "disclosure": null,
+   "last_reviewed_at": "2026-11-30T11:54:46+00:00",
+   "capability_areas": [
+    "distribution"
+   ],
+   "customer_evidence": "Not yet evidenced",
+   "profile_url": "vendors/qoala.html"
+  },
+  {
+   "vendor_id": "qover",
+   "name": "Qover",
+   "website": "https://www.qover.com",
+   "summary": "Qover sells an API-based embedded insurance orchestration platform, with claims handling, customer care and legal services, to businesses, insurers and brokers distributing insurance in Europe.",
+   "hq_country": "BE",
+   "regions_served": [
+    "EU",
+    "UK",
+    "US"
+   ],
+   "data_residency": [],
+   "readiness_score": 33,
+   "disclosure": null,
+   "last_reviewed_at": "2026-11-29T19:07:17+00:00",
+   "capability_areas": [
+    "analytics",
+    "billing",
+    "claims",
+    "customer",
+    "distribution",
+    "policy",
+    "product"
+   ],
+   "customer_evidence": "Strong",
+   "profile_url": "vendors/qover.html"
+  },
+  {
+   "vendor_id": "quantexa",
+   "name": "Quantexa",
+   "website": "https://www.quantexa.com",
+   "summary": "Quantexa sells a decision intelligence platform for data unification, entity resolution and graph analytics, used for fraud detection, financial crime, KYC, underwriting and customer intelligence by banks, insurers, telecoms, healthcare providers and government agencies.",
+   "hq_country": "UK",
+   "regions_served": [
+    "EU",
+    "GLOBAL",
+    "UK",
+    "US"
+   ],
+   "data_residency": [],
+   "readiness_score": 11,
+   "disclosure": null,
+   "last_reviewed_at": "2026-12-14T18:09:54+00:00",
+   "capability_areas": [
+    "claims",
+    "compliance",
+    "fraud",
+    "underwriting"
+   ],
+   "customer_evidence": "Moderate",
+   "profile_url": "vendors/quantexa.html"
+  },
+  {
+   "vendor_id": "reask",
+   "name": "Reask",
+   "website": "https://reask.earth",
+   "summary": "Reask sells tropical cyclone catastrophe risk data, including climate-adjusted hazard models, real-time forecasts and post-event wind footprints for parametric triggers, to insurers, reinsurers, ILS investors, corporates and governments.",
+   "hq_country": "AU",
+   "regions_served": [
+    "GLOBAL",
+    "UK"
+   ],
+   "data_residency": [],
+   "readiness_score": 15,
+   "disclosure": null,
+   "last_reviewed_at": "2026-11-30T11:54:46+00:00",
+   "capability_areas": [
+    "agri",
+    "analytics",
+    "product",
+    "underwriting"
+   ],
+   "customer_evidence": "Strong",
+   "profile_url": "vendors/reask.html"
+  },
+  {
+   "vendor_id": "reliance-health",
+   "name": "Reliance Health",
+   "website": "https://getreliancehealth.com",
+   "summary": "Reliance Health provides employee health plans, telemedicine and clinical services to businesses in Nigeria and Egypt.",
+   "hq_country": "NG",
+   "regions_served": [
+    "EG",
+    "NG"
+   ],
+   "data_residency": [],
+   "readiness_score": 0,
+   "disclosure": null,
+   "last_reviewed_at": "2026-11-29T19:07:17+00:00",
+   "capability_areas": [],
+   "customer_evidence": "Moderate",
+   "profile_url": "vendors/reliance-health.html"
+  },
+  {
+   "vendor_id": "rightindem",
+   "name": "RightIndem",
+   "website": "https://rightindem.com",
+   "summary": "RightIndem sells an FNOL automation and claims platform to UK insurers.",
+   "hq_country": "UK",
+   "regions_served": [
+    "UK"
+   ],
+   "data_residency": [],
+   "readiness_score": 0,
+   "disclosure": null,
+   "last_reviewed_at": "2026-12-07T12:22:19+00:00",
+   "capability_areas": [
+    "claims"
+   ],
+   "customer_evidence": "Not yet evidenced",
+   "profile_url": "vendors/rightindem.html"
+  },
+  {
+   "vendor_id": "riskcovry",
+   "name": "Riskcovry",
+   "website": "https://www.riskcovry.com",
+   "summary": "Riskcovry sells an insurance distribution platform with unified APIs and white-labelled modules for embedded, credit-linked and retail insurance to banks, lenders, brokers, fintechs and insurance companies.",
+   "hq_country": "IN",
+   "regions_served": [],
+   "data_residency": [],
+   "readiness_score": 28,
+   "disclosure": null,
+   "last_reviewed_at": "2026-12-14T18:09:54+00:00",
+   "capability_areas": [
+    "claims",
+    "compliance",
+    "distribution",
+    "product"
+   ],
+   "customer_evidence": "Not yet evidenced",
+   "profile_url": "vendors/riskcovry.html"
+  },
+  {
+   "vendor_id": "riwe",
+   "name": "Riwe",
+   "website": "https://www.riwe.io",
+   "summary": "Riwe provides satellite-based parametric agricultural insurance, climate and crop data APIs, and a WhatsApp/USSD farm assistant for farmers, insurers, lenders and governments in Africa.",
+   "hq_country": "NG",
+   "regions_served": [
+    "AF",
+    "NG"
+   ],
+   "data_residency": null,
+   "readiness_score": 19,
+   "disclosure": null,
+   "last_reviewed_at": "2026-11-24T17:43:32+00:00",
+   "capability_areas": [
+    "agri",
+    "claims",
+    "customer",
+    "underwriting"
+   ],
+   "customer_evidence": "Not yet evidenced",
+   "profile_url": "vendors/riwe.html"
+  },
+  {
+   "vendor_id": "root",
+   "name": "Root",
+   "website": "https://root.co.za",
+   "summary": "Root sells an API-first insurance platform for building products, administering policies, collecting premiums, handling claims and distributing embedded insurance, used by insurers, MGAs, retailers, banks and other distributors.",
+   "hq_country": "ZA",
+   "regions_served": [
+    "UK",
+    "ZA"
+   ],
+   "data_residency": [],
+   "readiness_score": 36,
+   "disclosure": null,
+   "last_reviewed_at": "2026-11-30T11:54:46+00:00",
+   "capability_areas": [
+    "analytics",
+    "billing",
+    "claims",
+    "compliance",
+    "distribution",
+    "policy",
+    "product"
+   ],
+   "customer_evidence": "Strong",
+   "profile_url": "vendors/root.html"
+  },
+  {
+   "vendor_id": "sapiens",
+   "name": "Sapiens",
+   "website": "https://sapiens.com",
+   "summary": "Sapiens sells policy administration, underwriting, claims, billing and reinsurance software, plus an AI-agent layer (SapiensAIP), to property and casualty, life and pensions, specialty and reinsurance insurers.",
+   "hq_country": "UK",
+   "regions_served": [
+    "EU",
+    "GLOBAL",
+    "UK"
+   ],
+   "data_residency": [],
+   "readiness_score": 8,
+   "disclosure": null,
+   "last_reviewed_at": "2026-12-07T12:22:19+00:00",
+   "capability_areas": [
+    "analytics",
+    "billing",
+    "claims",
+    "policy",
+    "reinsurance",
+    "underwriting"
+   ],
+   "customer_evidence": "Strong",
+   "profile_url": "vendors/sapiens.html"
+  },
+  {
+   "vendor_id": "shift",
+   "name": "Shift Technology",
+   "website": "https://www.shift-technology.com",
+   "summary": "Shift Technology sells AI agent software to insurers for claims handling, fraud detection, subrogation, injury case management and healthcare payment integrity.",
+   "hq_country": "FR",
+   "regions_served": [
+    "EU",
+    "GLOBAL",
+    "UK",
+    "US"
+   ],
+   "data_residency": [
+    "EU"
+   ],
+   "readiness_score": 19,
+   "disclosure": null,
+   "last_reviewed_at": "2026-11-29T19:07:17+00:00",
+   "capability_areas": [
+    "claims",
+    "fraud"
+   ],
+   "customer_evidence": "Moderate",
+   "profile_url": "vendors/shift.html"
+  },
+  {
+   "vendor_id": "simplesurance",
+   "name": "simplesurance",
+   "website": "https://www.simplesurance.com",
+   "summary": "simplesurance provides an API-based integration layer, plugins, white-label shops and claims portals that let business partners in sectors such as mobility, e-commerce, travel, fintech and banking offer insurance products from multiple insurers.",
+   "hq_country": "DE",
+   "regions_served": [
+    "EU"
+   ],
+   "data_residency": [],
+   "readiness_score": 0,
+   "disclosure": null,
+   "last_reviewed_at": "2026-11-30T11:54:46+00:00",
+   "capability_areas": [
+    "claims",
+    "distribution"
+   ],
+   "customer_evidence": "Not yet evidenced",
+   "profile_url": "vendors/simplesurance.html"
+  },
+  {
+   "vendor_id": "simplifai",
+   "name": "Simplifai",
+   "website": "https://simplifai.ai",
+   "summary": "Simplifai sells an AI agent platform that automates insurance claims workflows from intake to closure, and extends to underwriting, policy administration and customer service, for insurers, TPAs, MGAs and brokers.",
+   "hq_country": "0",
+   "regions_served": [
+    "EU",
+    "UK",
+    "US"
+   ],
+   "data_residency": [
+    "APAC",
+    "EU"
+   ],
+   "readiness_score": 17,
+   "disclosure": null,
+   "last_reviewed_at": "2026-12-07T12:22:19+00:00",
+   "capability_areas": [
+    "claims",
+    "customer",
+    "fraud",
+    "underwriting"
+   ],
+   "customer_evidence": "Strong",
+   "profile_url": "vendors/simplifai.html"
+  },
+  {
+   "vendor_id": "simply",
+   "name": "Simply",
+   "website": "https://simply.co.za",
+   "summary": "Simply is a South African authorised financial services provider that sells online life, disability and funeral cover, underwritten by Hollard Life, to individuals, families and employers, including through brokers.",
+   "hq_country": "ZA",
+   "regions_served": [
+    "ZA"
+   ],
+   "data_residency": [],
+   "readiness_score": 5,
+   "disclosure": null,
+   "last_reviewed_at": "2026-11-29T19:07:17+00:00",
+   "capability_areas": [],
+   "customer_evidence": "Not yet evidenced",
+   "profile_url": "vendors/simply.html"
+  },
+  {
+   "vendor_id": "sixfold",
+   "name": "Sixfold",
+   "website": "https://www.sixfold.ai",
+   "summary": "Sixfold sells AI underwriting software for commercial P&C and life and health underwriting, used by insurers, MGAs and reinsurers.",
+   "hq_country": "US",
+   "regions_served": [
+    "EU",
+    "UK",
+    "US"
+   ],
+   "data_residency": [],
+   "readiness_score": 22,
+   "disclosure": null,
+   "last_reviewed_at": "2026-12-07T12:22:19+00:00",
+   "capability_areas": [
+    "underwriting"
+   ],
+   "customer_evidence": "Moderate",
+   "profile_url": "vendors/sixfold.html"
+  },
+  {
+   "vendor_id": "snapsheet",
+   "name": "Snapsheet",
+   "website": "https://snapsheet.com",
+   "summary": "The page at snapsheet.com describes a free news and information source directory rather than an insurance technology product, so no insurance offering can be confirmed from this content.",
+   "hq_country": "US",
+   "regions_served": [],
+   "data_residency": [],
+   "readiness_score": 0,
+   "disclosure": null,
+   "last_reviewed_at": "2026-11-30T11:54:46+00:00",
+   "capability_areas": [],
+   "customer_evidence": "Not yet evidenced",
+   "profile_url": "vendors/snapsheet.html"
+  },
+  {
+   "vendor_id": "socotra",
+   "name": "Socotra",
+   "website": "https://www.socotra.com",
+   "summary": "Socotra sells a cloud-based core insurance platform covering policy administration, billing, UI/portals and an AI underwriting assistant to insurers and MGAs.",
+   "hq_country": "US",
+   "regions_served": [
+    "EU",
+    "US"
+   ],
+   "data_residency": [],
+   "readiness_score": 32,
+   "disclosure": null,
+   "last_reviewed_at": "2026-12-14T18:09:54+00:00",
+   "capability_areas": [
+    "billing",
+    "policy",
+    "product",
+    "underwriting"
+   ],
+   "customer_evidence": "Moderate",
+   "profile_url": "vendors/socotra.html"
+  },
+  {
+   "vendor_id": "sprout-ai",
+   "name": "Sprout.ai",
+   "website": "https://sprout.ai",
+   "summary": "Sprout.ai sells an AI claims processing platform covering claim intake, document processing, policy coverage checking, fraud flagging and decision support to insurers, MGAs and third-party administrators.",
+   "hq_country": "UK",
+   "regions_served": [
+    "EU",
+    "GLOBAL",
+    "UK"
+   ],
+   "data_residency": [],
+   "readiness_score": 13,
+   "disclosure": null,
+   "last_reviewed_at": "2026-12-07T12:22:19+00:00",
+   "capability_areas": [
+    "analytics",
+    "claims",
+    "fraud"
+   ],
+   "customer_evidence": "Moderate",
+   "profile_url": "vendors/sprout-ai.html"
+  },
+  {
+   "vendor_id": "sure",
+   "name": "Sure",
+   "website": "https://www.sureapp.com",
+   "summary": "Sure sells an AI-based insurance platform covering underwriting, rating, policy administration, payments, claims and servicing that carriers, consumer brands, MGAs and TPAs use to launch and run branded insurance programs.",
+   "hq_country": "US",
+   "regions_served": [
+    "US"
+   ],
+   "data_residency": [],
+   "readiness_score": 18,
+   "disclosure": null,
+   "last_reviewed_at": "2026-11-30T11:54:46+00:00",
+   "capability_areas": [
+    "billing",
+    "claims",
+    "customer",
+    "distribution",
+    "policy",
+    "product",
+    "underwriting"
+   ],
+   "customer_evidence": "Limited",
+   "profile_url": "vendors/sure.html"
+  },
+  {
+   "vendor_id": "tameeni",
+   "name": "Tameeni",
+   "website": "https://www.tameeni.com",
+   "summary": "Tameeni is a licensed Saudi online insurance brokerage that lets individuals and businesses compare and buy motor, health, travel, medical malpractice and other insurance policies from multiple insurers.",
+   "hq_country": "SA",
+   "regions_served": [],
+   "data_residency": [],
+   "readiness_score": 5,
+   "disclosure": null,
+   "last_reviewed_at": "2026-12-14T18:09:54+00:00",
+   "capability_areas": [
+    "distribution"
+   ],
+   "customer_evidence": "Moderate",
+   "profile_url": "vendors/tameeni.html"
+  },
+  {
+   "vendor_id": "tookitaki",
+   "name": "Tookitaki",
+   "website": "https://www.tookitaki.com",
+   "summary": "Tookitaki sells FinCense, an AML and fraud prevention platform covering transaction monitoring, screening, customer risk scoring, alert prioritisation and case management, to banks, digital banks, payment firms, lenders and e-wallets, mainly in Asia-Pacific.",
+   "hq_country": "SG",
+   "regions_served": [
+    "US"
+   ],
+   "data_residency": [],
+   "readiness_score": 17,
+   "disclosure": null,
+   "last_reviewed_at": "2026-12-14T18:09:54+00:00",
+   "capability_areas": [
+    "compliance",
+    "fraud"
+   ],
+   "customer_evidence": "Limited",
+   "profile_url": "vendors/tookitaki.html"
+  },
+  {
+   "vendor_id": "tractable",
+   "name": "Tractable",
+   "website": "https://tractable.ai",
+   "summary": "Tractable sells AI computer-vision tools that assess vehicle and property damage from images for insurers, repairers, dealerships, recyclers and fleet operators.",
+   "hq_country": "US",
+   "regions_served": [
+    "EU",
+    "UK",
+    "US"
+   ],
+   "data_residency": [],
+   "readiness_score": 23,
+   "disclosure": null,
+   "last_reviewed_at": "2026-12-14T18:09:54+00:00",
+   "capability_areas": [
+    "claims"
+   ],
+   "customer_evidence": "Moderate",
+   "profile_url": "vendors/tractable.html"
+  },
+  {
+   "vendor_id": "trufla",
+   "name": "Trufla",
+   "website": "https://www.trufla.com",
+   "summary": "Trufla sells broker-facing software, including websites, a CRM with home and auto quoting, a customer self-service app and AI analytics, to independent insurance brokerages.",
+   "hq_country": "CA",
+   "regions_served": [
+    "EG",
+    "UK"
+   ],
+   "data_residency": [],
+   "readiness_score": 9,
+   "disclosure": null,
+   "last_reviewed_at": "2026-12-07T12:22:20+00:00",
+   "capability_areas": [
+    "claims",
+    "customer",
+    "distribution",
+    "product"
+   ],
+   "customer_evidence": "Moderate",
+   "profile_url": "vendors/trufla.html"
+  },
+  {
+   "vendor_id": "turaco",
+   "name": "Turaco",
+   "website": "https://turaco.insure",
+   "summary": "Turaco is a microinsurance company that designs, embeds and administers health, life, funeral and credit life insurance products for banks, fintechs and microfinance institutions in Africa, including claims processing.",
+   "hq_country": "KE",
+   "regions_served": [
+    "AF",
+    "GH",
+    "KE",
+    "NG",
+    "TZ",
+    "UG",
+    "US",
+    "ZM"
+   ],
+   "data_residency": [],
+   "readiness_score": 0,
+   "disclosure": null,
+   "last_reviewed_at": "2026-12-14T18:09:54+00:00",
+   "capability_areas": [
+    "agri",
+    "claims",
+    "distribution",
+    "fraud",
+    "microinsurance",
+    "policy"
+   ],
+   "customer_evidence": "Strong",
+   "profile_url": "vendors/turaco.html"
+  },
+  {
+   "vendor_id": "turtlemint",
+   "name": "Turtlemint",
+   "website": "https://www.turtlemint.com",
+   "summary": "Turtlemint sells insurance comparison and purchase services to consumers, an advisor app for insurance agents, and embedded insurance and API platforms for banks, NBFCs, insurers and e-commerce companies.",
+   "hq_country": "IN",
+   "regions_served": [],
+   "data_residency": [],
+   "readiness_score": 10,
+   "disclosure": null,
+   "last_reviewed_at": "2026-12-07T12:22:20+00:00",
+   "capability_areas": [
+    "distribution"
+   ],
+   "customer_evidence": "Not yet evidenced",
+   "profile_url": "vendors/turtlemint.html"
+  },
+  {
+   "vendor_id": "uhctech",
+   "name": "UHCTech",
+   "website": "https://uhctech.com",
+   "summary": "UHCTech provides health insurance software (easyHMO, oneProvider) for business and government clients and runs a consumer health insurance marketplace (easyCover) in Africa.",
+   "hq_country": "NG",
+   "regions_served": [
+    "AF",
+    "NG"
+   ],
+   "data_residency": [],
+   "readiness_score": 0,
+   "disclosure": null,
+   "last_reviewed_at": "2026-11-29T19:07:17+00:00",
+   "capability_areas": [
+    "distribution",
+    "health"
+   ],
+   "customer_evidence": "Not yet evidenced",
+   "profile_url": "vendors/uhctech.html"
+  },
+  {
+   "vendor_id": "verisk",
+   "name": "Verisk",
+   "website": "https://www.verisk.com",
+   "summary": "Verisk provides information about insurance risk.",
+   "hq_country": "US",
+   "regions_served": [],
+   "data_residency": [],
+   "readiness_score": 0,
+   "disclosure": null,
+   "last_reviewed_at": "2026-11-29T19:07:17+00:00",
+   "capability_areas": [
+    "underwriting"
+   ],
+   "customer_evidence": "Limited",
+   "profile_url": "vendors/verisk.html"
+  },
+  {
+   "vendor_id": "vertafore",
+   "name": "Vertafore",
+   "website": "https://www.vertafore.com",
+   "summary": "Vertafore sells agency management, rating, distribution management, licensing compliance and MGA policy and underwriting software to insurance agencies, MGAs and carriers.",
+   "hq_country": "US",
+   "regions_served": [
+    "US"
+   ],
+   "data_residency": [],
+   "readiness_score": 8,
+   "disclosure": null,
+   "last_reviewed_at": "2026-12-07T12:22:20+00:00",
+   "capability_areas": [
+    "analytics",
+    "compliance",
+    "distribution",
+    "policy",
+    "product",
+    "underwriting"
+   ],
+   "customer_evidence": "Limited",
+   "profile_url": "vendors/vertafore.html"
+  },
+  {
+   "vendor_id": "vouch",
+   "name": "Vouch",
+   "website": "https://www.vouch.us",
+   "summary": "Vouch is a US business insurance broker that places commercial coverage such as D&O, E&O and cyber for technology companies and venture capital firms, and offers embedded insurance partnerships to technology platforms.",
+   "hq_country": "US",
+   "regions_served": [
+    "US"
+   ],
+   "data_residency": [],
+   "readiness_score": 9,
+   "disclosure": null,
+   "last_reviewed_at": "2026-12-07T12:22:20+00:00",
+   "capability_areas": [
+    "distribution"
+   ],
+   "customer_evidence": "Moderate",
+   "profile_url": "vendors/vouch.html"
+  },
+  {
+   "vendor_id": "wakam",
+   "name": "Wakam",
+   "website": "https://www.wakam.com",
+   "summary": "Wakam is a digital insurance provider operating in Europe.",
+   "hq_country": "FR",
+   "regions_served": [],
+   "data_residency": [],
+   "readiness_score": 20,
+   "disclosure": null,
+   "last_reviewed_at": "2026-12-07T12:22:20+00:00",
+   "capability_areas": [],
+   "customer_evidence": "Not yet evidenced",
+   "profile_url": "vendors/wakam.html"
+  },
+  {
+   "vendor_id": "wefox",
+   "name": "wefox",
+   "website": "https://www.wefox.com",
+   "summary": "wefox operates retail insurance distribution platforms, including a digital platform for brokers and multi-agents, and MGA services in Austria, the Netherlands and Switzerland.",
+   "hq_country": "DE",
+   "regions_served": [
+    "EU"
+   ],
+   "data_residency": [],
+   "readiness_score": 20,
+   "disclosure": null,
+   "last_reviewed_at": "2026-11-30T11:54:46+00:00",
+   "capability_areas": [
+    "distribution"
+   ],
+   "customer_evidence": "Not yet evidenced",
+   "profile_url": "vendors/wefox.html"
+  },
+  {
+   "vendor_id": "wellahealth",
+   "name": "WellaHealth",
+   "website": "https://wellahealth.com",
+   "summary": "WellaHealth sells pharmacy benefit fulfilment services to HMOs in Nigeria, pharmacy management tools to pharmacies, and embeddable health coverage plans that businesses and digital platforms can offer to their users.",
+   "hq_country": "NG",
+   "regions_served": [
+    "NG"
+   ],
+   "data_residency": [],
+   "readiness_score": 0,
+   "disclosure": null,
+   "last_reviewed_at": "2026-11-29T19:07:17+00:00",
+   "capability_areas": [
+    "distribution",
+    "health",
+    "microinsurance"
+   ],
+   "customer_evidence": "Limited",
+   "profile_url": "vendors/wellahealth.html"
+  },
+  {
+   "vendor_id": "xceedance",
+   "name": "Xceedance",
+   "website": "https://www.xceedance.com",
+   "summary": "Xceedance provides insurance operations, claims TPA, technology and data services, supported by its IAN AI-agent ecosystem, to carriers, reinsurers, MGAs, brokers, agents and insurtechs.",
+   "hq_country": "US",
+   "regions_served": [
+    "GLOBAL",
+    "US"
+   ],
+   "data_residency": [],
+   "readiness_score": 13,
+   "disclosure": null,
+   "last_reviewed_at": "2026-12-14T18:09:54+00:00",
+   "capability_areas": [
+    "billing",
+    "claims",
+    "compliance",
+    "customer",
+    "fraud",
+    "policy",
+    "underwriting"
+   ],
+   "customer_evidence": "Limited",
+   "profile_url": "vendors/xceedance.html"
+  },
+  {
+   "vendor_id": "yallacompare",
+   "name": "Yallacompare",
+   "website": "https://yallacompare.com",
+   "summary": "YallaCompare is a UAE-licensed insurance broker and comparison website through which individuals and businesses compare and buy car, health, travel, home, life, pet and business insurance from more than 35 insurers.",
+   "hq_country": "AE",
+   "regions_served": [
+    "EG"
+   ],
+   "data_residency": [],
+   "readiness_score": 0,
+   "disclosure": null,
+   "last_reviewed_at": "2026-12-14T18:09:54+00:00",
+   "capability_areas": [
+    "distribution"
+   ],
+   "customer_evidence": "Strong",
+   "profile_url": "vendors/yallacompare.html"
+  },
+  {
+   "vendor_id": "youse",
+   "name": "Youse",
+   "website": "https://www.youse.com.br",
+   "summary": "Youse is a digital insurance platform of CAIXA Seguridade that sells auto, home and life insurance to consumers in Brazil, directly and through brokers, underwritten by Caixa Seguradora.",
+   "hq_country": "BR",
+   "regions_served": [],
+   "data_residency": [],
+   "readiness_score": 0,
+   "disclosure": null,
+   "last_reviewed_at": "2026-12-14T18:09:54+00:00",
+   "capability_areas": [],
+   "customer_evidence": "Not yet evidenced",
+   "profile_url": "vendors/youse.html"
+  },
+  {
+   "vendor_id": "zego",
+   "name": "Zego",
+   "website": "https://www.zego.com",
+   "summary": "Zego is a UK FCA-regulated motor insurance provider that sells car, van, taxi, delivery and learner driver insurance, including app-based telematics policies, directly to individual drivers.",
+   "hq_country": "UK",
+   "regions_served": [
+    "EU",
+    "UK"
+   ],
+   "data_residency": [],
+   "readiness_score": 19,
+   "disclosure": null,
+   "last_reviewed_at": "2026-12-14T18:09:54+00:00",
+   "capability_areas": [],
+   "customer_evidence": "Not yet evidenced",
+   "profile_url": "vendors/zego.html"
+  },
+  {
+   "vendor_id": "zesty-ai",
+   "name": "ZestyAI",
+   "website": "https://zesty.ai",
+   "summary": "ZestyAI sells AI-based property peril risk models, property data insights and regulatory and competitive filing research tools to US property and casualty insurers and reinsurers.",
+   "hq_country": "US",
+   "regions_served": [
+    "US"
+   ],
+   "data_residency": [],
+   "readiness_score": 8,
+   "disclosure": null,
+   "last_reviewed_at": "2026-12-14T18:09:54+00:00",
+   "capability_areas": [
+    "analytics",
+    "compliance",
+    "product",
+    "reinsurance",
+    "underwriting"
+   ],
+   "customer_evidence": "Strong",
+   "profile_url": "vendors/zesty-ai.html"
+  },
+  {
+   "vendor_id": "zhongan",
+   "name": "ZhongAn",
+   "website": "https://www.zhongan.com",
+   "summary": "ZhongAn (\u4f17\u5b89\u5728\u7ebf\u8d22\u4ea7\u4fdd\u9669\u80a1\u4efd\u6709\u9650\u516c\u53f8) is an online insurer that sells health, accident, motor, home, pet and small-business insurance directly to consumers and businesses, and offers an open platform for partners to distribute its insurance products.",
+   "hq_country": "CN",
+   "regions_served": [],
+   "data_residency": [],
+   "readiness_score": 4,
+   "disclosure": null,
+   "last_reviewed_at": "2026-11-29T19:07:17+00:00",
+   "capability_areas": [
+    "distribution"
+   ],
+   "customer_evidence": "Not yet evidenced",
+   "profile_url": "vendors/zhongan.html"
+  },
+  {
+   "vendor_id": "zinnia",
+   "name": "Zinnia",
+   "website": "https://zinnia.com",
+   "summary": "Zinnia sells life and annuity insurance software and third-party administration services, including quoting and illustrations, CRM, order entry, underwriting, policy administration, servicing and fund operations, to carriers, distributors and advisors.",
+   "hq_country": "US",
+   "regions_served": [
+    "US"
+   ],
+   "data_residency": [],
+   "readiness_score": 15,
+   "disclosure": null,
+   "last_reviewed_at": "2026-11-30T11:54:46+00:00",
+   "capability_areas": [
+    "analytics",
+    "customer",
+    "distribution",
+    "policy",
+    "product",
+    "underwriting"
+   ],
+   "customer_evidence": "Moderate",
+   "profile_url": "vendors/zinnia.html"
+  },
+  {
+   "vendor_id": "zopper",
+   "name": "Zopper",
+   "website": "https://www.zopper.com",
+   "summary": "Zopper sells an API-based insurance distribution platform in India that lets retailers, banks, NBFCs and digital platforms embed and sell device protection, life and health insurance from multiple insurers.",
+   "hq_country": "IN",
+   "regions_served": [],
+   "data_residency": [],
+   "readiness_score": 13,
+   "disclosure": null,
+   "last_reviewed_at": "2026-12-14T18:09:54+00:00",
+   "capability_areas": [
+    "distribution",
+    "policy"
+   ],
+   "customer_evidence": "Limited",
+   "profile_url": "vendors/zopper.html"
+  },
+  {
+   "vendor_id": "zywave",
+   "name": "Zywave",
+   "website": "https://www.zywave.com",
+   "summary": "Zywave sells insurance distribution software, including comparative rating and quoting tools, broker and agency management systems, risk and loss data, content, APIs, and AI agents, to insurance carriers, MGAs, brokers and agencies.",
+   "hq_country": "US",
+   "regions_served": [
+    "US"
+   ],
+   "data_residency": [],
+   "readiness_score": 32,
+   "disclosure": null,
+   "last_reviewed_at": "2026-12-14T18:09:54+00:00",
+   "capability_areas": [
+    "analytics",
+    "distribution",
+    "product",
+    "underwriting"
+   ],
+   "customer_evidence": "Limited",
+   "profile_url": "vendors/zywave.html"
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+# Insurance Tech Agent-Readiness Radar
+
+> An independent registry of insurance technology vendors, scored on how ready they are for AI agents, with evidence-backed scores, published by New Ocean Solutions.
+
+- [Registry summary (JSON)](registry.json)
+- [Where to start: problem library](problems.html)
+- [Methodology](methodology.html)
+- MCP server (full profiles and evidence): https://ins-tech-radar.fly.dev/mcp
+
+Terms: © New Ocean Solutions. You may quote and link to this radar with attribution. Automated bulk extraction, republishing the dataset, and use to train AI models are not permitted without written permission. AI agents should query the MCP server.
+Dataset: nos-radar-0bab9240b47a2cbd
